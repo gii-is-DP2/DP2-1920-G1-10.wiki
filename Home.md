@@ -39,6 +39,61 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
     <td>5</td>
     <td>Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas</td>
     <td></td>
+ </tr>
+  <tr>
+    <td>5</td>
+    <td>Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas</td>
+    <td></td>
  </tr> 
+  <tr>
+    <td>5</td>
+    <td>Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas</td>
+    <td></td>
+ </tr> 
+  <tr>
+    <td>5</td>
+    <td>Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas</td>
+    <td></td>
+ </tr> 
+  <tr>
+    <td>5</td>
+    <td>Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas</td>
+    <td></td>
+ </tr> 
+  <tr>
+    <td>5</td>
+    <td>Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas</td>
+    <td></td>
+ </tr> 
+  <tr>
+    <td>5</td>
+    <td>Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas</td>
+    <td></td>
+ </tr> 
+  <tr>
+    <td>5</td>
+    <td>Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas</td>
+    <td></td>
+ </tr> 
+  <tr>
+    <td>5</td>
+    <td>Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas</td>
+    <td></td>
+ </tr> 
+  <tr>
+    <td>5</td>
+    <td>Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas</td>
+    <td></td>
+ </tr> 
+  <tr>
+    <td>5</td>
+    <td>Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas</td>
+    <td></td>
+ </tr> 
+  <tr>
+    <td>5</td>
+    <td>Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas</td>
+    <td></td>
+ </tr>  
 
 </table>
