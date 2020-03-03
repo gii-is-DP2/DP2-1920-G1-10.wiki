@@ -10,30 +10,36 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
     <th>ID</th>
     <th>Descripción</th>
     <th>Sprint</th>
+    <td></td>
   </tr>
   <tr>
     <td>1</td>
     <td>Como usuario de PeTinder, quiero una barra de búsqueda para encontrar animales específicos con los que concertar citas</td>
+    <td></td>
   </tr>
 
   <tr>
     <td>2</td>
     <td>Como usuario de PeTinder, quiero una opción de filtrar por especie para reducir mis resultados basado en lo que necesito</td>
+    <td></td>
   </tr>
 
   <tr>
     <td>3</td>
     <td>Como usuario de PeTinder, quiero una lista de resultados cuando acceda a la parte de citas de apareamiento, para ver los animales disponibles</td>
+    <td></td>
   </tr>
 
   <tr>
     <td>4</td>
     <td>Como usuario de PeTinder, quiero ver la información completa relevante del animal que elija para determinar si es un buen candidato para mi mascota</td>
+    <td></td>
   </tr>
 
   <tr>
     <td>5</td>
     <td>Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas</td>
+    <td></td>
  </tr> 
 
 </table>
