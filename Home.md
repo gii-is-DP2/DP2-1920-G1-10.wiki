@@ -10,7 +10,6 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
     <th>ID</th>
     <th>Descripción</th>
     <th>Sprint</th>
-    <td></td>
   </tr>
   <tr>
     <td>1</td>
