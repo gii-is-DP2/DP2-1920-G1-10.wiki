@@ -1,11 +1,10 @@
 <h1 align="center">Introducción</h1>
 <p>PeTinder, es una plataforma que se centra en el cruce de mascotas en la que los usuarios pueden concertar citas para producir camadas. Paralelamente se realiza otro sistema de tienda, que permite realizar compras de productos disponibles en la misma.</p>
 <h1 align="center">Miembros del Equipo G1-10</h1>
-<div id = "tabla" align="center">
 <table>
   <tr>
-    <th>Apellidos</th>
-    <th>Nombre</th>
+    <th align="left">Apellidos</th>
+    <th align="right">Nombre</th>
   </tr>
   <tr>
     <td>Fernández Zambrano</td>
@@ -24,7 +23,6 @@
     <td>Félix</td>
 </tr>
 </table>
-</div>
 <h1 align="center">Organización del trabajo</h1>
 Las historias de usuario se dividirán en 2 grupos: <br><br>
 1. Luis Pardo & José María Fernández, realizando las primeras 11 historias de usuario <br>
