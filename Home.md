@@ -1,3 +1,5 @@
+<h1 align="center">Introducción</h1>
+<p>PeTinder, es una plataforma que se centra en el cruce de mascotas, de forma que los usuarios puedan concertar citas para producir camadas. Paralelamente se realiza otro sistema de tienda, que permite realizar compras de productos disponibles en la tienda.</p>
 <h1 align="center">Product Backlog</h1>
 <table style="width:100%">
   <tr>
