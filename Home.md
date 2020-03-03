@@ -3,8 +3,8 @@
 <h1 align="center">Miembros del Equipo G1-10</h1>
 <table>
   <tr>
-    <th align="left">Apellidos</th>
-    <th align="right">Nombre</th>
+    <th>Apellidos</th>
+    <th>Nombre</th>
   </tr>
   <tr>
     <td>Fernández Zambrano</td>
