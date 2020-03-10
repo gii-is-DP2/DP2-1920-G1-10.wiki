@@ -120,24 +120,24 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
   <tr>
     <td>14</td>
     <td>Como usuario de PeTinder, quiero una lista de resultados cuando acceda a la parte de Tienda, para ver los productos disponibles</td>
-    <td></td>
+    <td>1</td>
     <td></td>
  </tr>  
   <tr>
     <td>15</td>
     <td> Como usuario de PeTinder, quiero un botón de reservar producto para, en caso de que haya en stock, se me reserve una (o varias) unidad(es)</td>
-    <td></td>
+    <td>1</td>
     <td></td>
  </tr>  
   <tr>
     <td>16</td>
     <td>Como usuario de PeTinder, quiero poder elegir la cantidad de productos que quiero reservar/comprar para poder reservar o comprar más de uno en caso necesario</td>
-    <td></td>
+    <td>2</td>
     <td></td>
  </tr>  
   <tr>
     <td>17</td>
-    <td> Como usuario de PeTinder, quiero pedir productos que estén agotados para tenerlos a mi disposición cuanto antes</td>
+    <td> Como usuario de PeTinder, quiero reservar productos que estén agotados para tenerlos a mi disposición cuanto antes</td>
     <td></td>
     <td></td>
  </tr>  
