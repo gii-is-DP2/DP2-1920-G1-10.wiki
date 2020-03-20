@@ -126,14 +126,14 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
  </tr>  
   <tr>
     <td>15</td>
-    <td>Como usuario de PeTinder, quiero poder elegir la cantidad de productos que quiero comprar para poder elegir más de uno en caso necesario</td>
+    <td>Como usuario de PeTinder, quiero reservar productos que estén agotados para tenerlos a mi disposición cuanto antes</td>
     <td>2</td>
     <td>2</td>
  </tr>
 
   <tr>
     <td>16</td>
-    <td> Como usuario de PeTinder, quiero reservar productos que estén agotados para tenerlos a mi disposición cuanto antes</td>
+    <td> Como usuario de PeTinder, quiero poder elegir la cantidad de productos que quiero comprar para poder elegir más de uno en caso necesario</td>
     <td></td>
     <td>2</td>
  </tr>  
