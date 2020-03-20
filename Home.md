@@ -53,7 +53,7 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
   <tr>
     <td>3</td>
     <td>Como usuario de PeTinder, quiero una lista de resultados cuando acceda a la parte de citas de apareamiento, para ver los animales disponibles</td>
-    <td></td>
+    <td>1</td>
     <td></td>
   </tr>
 
