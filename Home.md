@@ -152,13 +152,13 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
   <tr>
     <td>19</td>
     <td>Como administrador de PetClinic, quiero un sistema que me permita crear productos.</td>
-    <td></td>
+    <td>1</td>
     <td>2</td>
  </tr>  
  <tr>
     <td>20</td>
     <td>Como administrador de PetClinic, quiero un sistema que me permita eliminar productos.</td>
-    <td></td>
+    <td>1</td>
     <td>2</td>
  </tr>  
 </table>
