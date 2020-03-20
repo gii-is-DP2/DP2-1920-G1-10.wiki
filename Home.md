@@ -1,5 +1,6 @@
 <h1 align="center">Introducción</h1>
-<p>PeTinder, es una plataforma que se centra en el cruce de mascotas en la que los usuarios pueden concertar citas para producir camadas. Paralelamente se realiza otro sistema de tienda, que permite realizar compras de productos disponibles en la misma.</p>
+<p>PeTinder, es una plataforma que se centra en el cruce de mascotas en la que los usuarios pueden concertar citas. 
+En paralelo, se realiza otro sistema de tienda, que permite realizar compras de productos disponibles en la misma.</p>
 <h1 align="center">Miembros del Equipo G1-10</h1>
 <table>
   <tr>
@@ -107,56 +108,57 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
  </tr> 
   <tr>
     <td>12</td>
-    <td>Como usuario de PeTinder, quiero una barra de búsqueda para encontrar productos específicos para comprar en el sitio web</td>
-    <td></td>
-    <td></td>
- </tr> 
-  <tr>
-    <td>13</td>
-    <td>Como usuario de PeTinder, quiero una opción de filtrar por producto para reducir mis resultados basado en lo que necesito</td>
-    <td></td>
-    <td></td>
- </tr> 
-  <tr>
-    <td>14</td>
     <td>Como usuario de PeTinder, quiero una lista de resultados cuando acceda a la parte de Tienda, para ver los productos disponibles</td>
     <td>1</td>
-    <td></td>
+    <td>2</td>
+ </tr>  
+  <tr>
+    <td>13</td>
+    <td> Como usuario de PeTinder, quiero un botón de reservar producto para, en caso de que haya en stock, se me reserve una (o varias) unidad(es)</td>
+    <td>1</td>
+    <td>2</td>
+ </tr>  
+  <tr>
+    <td>14</td>
+    <td>Como usuario de PeTinder, quiero poder elegir la cantidad de productos que quiero reservar para poder elegir más de uno en caso necesario</td>
+    <td>2</td>
+    <td>2</td>
  </tr>  
   <tr>
     <td>15</td>
-    <td> Como usuario de PeTinder, quiero un botón de reservar producto para, en caso de que haya en stock, se me reserve una (o varias) unidad(es)</td>
-    <td>1</td>
-    <td></td>
- </tr>  
+    <td>Como usuario de PeTinder, quiero poder elegir la cantidad de productos que quiero comprar para poder elegir más de uno en caso necesario</td>
+    <td>2</td>
+    <td>2</td>
+ </tr>
+
   <tr>
     <td>16</td>
-    <td>Como usuario de PeTinder, quiero poder elegir la cantidad de productos que quiero reservar/comprar para poder reservar o comprar más de uno en caso necesario</td>
-    <td>2</td>
+    <td> Como usuario de PeTinder, quiero reservar productos que estén agotados para tenerlos a mi disposición cuanto antes</td>
     <td></td>
+    <td>2</td>
  </tr>  
   <tr>
     <td>17</td>
-    <td> Como usuario de PeTinder, quiero reservar productos que estén agotados para tenerlos a mi disposición cuanto antes</td>
+    <td>Como usuario de PeTinder, quiero ver cuando un producto agotado ha repuesto su stock para saber cuándo puedo comprar dicho producto en la tienda</td>
     <td></td>
-    <td></td>
+    <td>2</td>
  </tr>  
   <tr>
     <td>18</td>
-    <td>Como usuario de PeTinder, quiero ver cuando un producto agotado ha repuesto su stock para saber cuándo puedo comprar dicho producto en la tienda</td>
+    <td>Como administrador de PeTinder, quiero ver qué productos agotados son los que más peticiones tienen para priorizar su reposición</td>
     <td></td>
-    <td></td>
+    <td>2</td>
  </tr>  
   <tr>
     <td>19</td>
-    <td>Como administrador de PeTinder, quiero ver qué productos agotados son los que más peticiones tienen para priorizar su reposición</td>
+    <td>Como administrador de PetClinic, quiero un sistema que me permita crear productos.</td>
     <td></td>
-    <td></td>
+    <td>2</td>
  </tr>  
-  <tr>
+ <tr>
     <td>20</td>
-    <td>Como administrador de PetClinic, quiero un sistema que me permita crear, modificar y eliminar productos, para poder añadir nuevos productos, elminiar otros que ya no tenga la tienda o cambiar las unidades disponibles.</td>
+    <td>Como administrador de PetClinic, quiero un sistema que me permita eliminar productos.</td>
     <td></td>
-    <td></td>
+    <td>2</td>
  </tr>  
 </table>
