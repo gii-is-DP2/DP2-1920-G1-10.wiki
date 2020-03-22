@@ -45,7 +45,7 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
 
   <tr>
     <td>2</td>
-    <td>Como usuario de PeTinder, quiero una opción de filtrar por especie para reducir mis resultados basado en lo que necesito</td>
+    <td>Como usuario de PeTinder, quiero una opción de editar mi oferta de apaeramiento para cambiar la descripción, en caso de que necesitara hacerlo</td>
     <td></td>
     <td></td>
   </tr>
