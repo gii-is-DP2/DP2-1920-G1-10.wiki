@@ -38,7 +38,7 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
   </tr>
   <tr>
     <td>1</td>
-    <td>Como usuario de PeTinder, quiero una barra de búsqueda para encontrar animales específicos con los que concertar citas</td>
+    <td>Como usuario de PeTinder, quiero poder crear una oferta de apareamiento para que otros usuarios puedan concertar una cita conmigo.</td>
     <td></td>
     <td></td>
   </tr>
@@ -52,7 +52,7 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
 
   <tr>
     <td>3</td>
-    <td>Como usuario de PeTinder, quiero una lista de resultados cuando acceda a la parte de citas de apareamiento, para ver los animales disponibles</td>
+    <td>Como usuario de PeTinder, quiero una lista de resultados cuando acceda a la parte de ofertas de apareamiento, para ver los animales disponibles</td>
     <td>1</td>
     <td></td>
   </tr>
@@ -145,7 +145,7 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
  </tr>  
   <tr>
     <td>18</td>
-    <td>Como administrador de PeTinder, quiero ver qué productos agotados son los que más peticiones tienen para priorizar su reposición</td>
+    <td>Como usuario de PeTinder, quiero poder acceder a una vista detallada de las características de un producto en concreto</td>
     <td></td>
     <td>2</td>
  </tr>  
