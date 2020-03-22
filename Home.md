@@ -45,7 +45,7 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
 
   <tr>
     <td>2</td>
-    <td>Como usuario de PeTinder, quiero una opción de editar mi oferta de apaeramiento para cambiar la descripción, en caso de que necesitara hacerlo</td>
+    <td>Como usuario de PeTinder, quiero una opción de eliminar mi oferta de apareamiento para que deje de estar disponible cuando ya no quiera cruzar a mi mascota</td>
     <td></td>
     <td></td>
   </tr>
