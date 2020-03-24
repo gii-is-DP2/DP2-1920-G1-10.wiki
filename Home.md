@@ -54,7 +54,7 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
     <td>3</td>
     <td>Como usuario de PeTinder, quiero una lista de resultados cuando acceda a la parte de ofertas de apareamiento, para ver los animales disponibles</td>
     <td>1</td>
-    <td></td>
+    <td>1</td>
   </tr>
 
   <tr>
@@ -68,43 +68,43 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
     <td>5</td>
     <td>Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas</td>
     <td></td>
-    <td></td>
+    <td>1</td>
  </tr> 
   <tr>
     <td>6</td>
     <td>Como usuario de PeTinder, quiero que salga una lista de mis mascotas compatibles con la que he elegido para determinar cuál quiero cruzar</td>
     <td></td>
-    <td></td>
+    <td>1</td>
  </tr> 
   <tr>
     <td>7</td>
     <td>Como usuario de PeTinder, quiero una notificación en mi perfil cuando alguien solicite cruzar mi mascota con la suya para saber cuándo otro usuario está interesado</td>
     <td></td>
-    <td></td>
+    <td>1</td>
  </tr> 
   <tr>
     <td>8</td>
     <td>Como usuario de PeTinder, quiero poder ver todas mis notificaciones listadas para poder verlas aunque ya las haya abierto</td>
     <td></td>
-    <td></td>
+    <td>1</td>
  </tr> 
   <tr>
     <td>9</td>
     <td>Como usuario de PeTinder, quiero un botón de aceptar en una cita para poder cerrar el trato y cruzar las mascotas </td>
     <td></td>
-    <td></td>
+    <td>1</td>
  </tr> 
   <tr>
     <td>10</td>
     <td>Como usuario de PeTinder, quiero un botón de rechazar en una cita para poder decidir si no es adecuada para mi mascota</td>
     <td></td>
-    <td></td>
+    <td>1</td>
  </tr> 
   <tr>
     <td>11</td>
     <td>Como usuario de PeTinder, quiero recibir una notificación cuando alguien acepte mi proposición de cruce para saber quiénes la han aceptado</td>
     <td></td>
-    <td></td>
+    <td>1</td>
  </tr> 
   <tr>
     <td>12</td>
