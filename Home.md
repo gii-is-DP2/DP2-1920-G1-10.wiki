@@ -40,14 +40,14 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
     <td>1</td>
     <td>Como usuario de PeTinder, quiero poder crear una oferta de apareamiento para que otros usuarios puedan concertar una cita conmigo.</td>
     <td></td>
-    <td></td>
+    <td>1</td>
   </tr>
 
   <tr>
     <td>2</td>
     <td>Como usuario de PeTinder, quiero una opción de eliminar mi oferta de apareamiento para que deje de estar disponible cuando ya no quiera cruzar a mi mascota</td>
     <td></td>
-    <td></td>
+    <td>1</td>
   </tr>
 
   <tr>
