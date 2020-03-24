@@ -61,7 +61,7 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
     <td>4</td>
     <td>Como usuario de PeTinder, quiero ver la información completa relevante del animal que elija para determinar si es un buen candidato para mi mascota</td>
     <td></td>
-    <td></td>
+    <td>1</td>
   </tr>
 
   <tr>
