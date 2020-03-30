@@ -53,7 +53,7 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
  <tr>
     <td>3</td>
     <td>Como usuario de PeTinder, quiero una opción de eliminar mi oferta de apareamiento para que deje de estar disponible cuando ya no quiera cruzar a mi mascota</td>
-    <td></td>
+    <td>2</td>
     <td>1</td>
   </tr>
 
