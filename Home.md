@@ -143,38 +143,38 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
     <td>2</td>
  </tr>  
   <tr>
-    <td>16</td>
+    <td>18</td>
     <td>Como usuario de PeTinder, quiero reservar productos que estén agotados para tenerlos a mi disposición cuanto antes</td>
     <td>2</td>
     <td>2</td>
  </tr>
 
   <tr>
-    <td>17</td>
+    <td>19</td>
     <td>Como usuario de PeTinder, quiero poder elegir la cantidad de productos que quiero comprar para poder elegir más de uno en caso necesario</td>
     <td>2</td>
     <td>2</td>
  </tr>  
   <tr>
-    <td>18</td>
+    <td>20</td>
     <td>Como usuario de PeTinder, quiero ver cuando un producto agotado ha repuesto su stock para saber cuándo puedo comprar dicho producto en la tienda</td>
     <td>2</td>
     <td>2</td>
  </tr>  
   <tr>
-    <td>19</td>
+    <td>21</td>
     <td>Como usuario de PeTinder, quiero poder acceder a una vista detallada de las características de un producto en concreto</td>
     <td>1</td>
     <td>2</td>
  </tr>  
   <tr>
-    <td>20</td>
+    <td>22</td>
     <td>Como administrador de PetClinic, quiero un sistema que me permita crear productos.</td>
     <td>1</td>
     <td>2</td>
  </tr>  
  <tr>
-    <td>21</td>
+    <td>23</td>
     <td>Como administrador de PetClinic, quiero un sistema que me permita eliminar productos.</td>
     <td>1</td>
     <td>2</td>
