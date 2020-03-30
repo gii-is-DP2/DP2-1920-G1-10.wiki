@@ -109,7 +109,7 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
   <tr>
     <td>12</td>
     <td>Como usuario de PeTinder, quiero recibir una notificación cuando alguien acepte mi proposición de cruce para saber quiénes la han aceptado</td>
-    <td></td>
+    <td>3</td>
     <td>1</td>
  </tr> 
   <tr>
@@ -139,20 +139,20 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
 
   <tr>
     <td>17</td>
-    <td> Como usuario de PeTinder, quiero poder elegir la cantidad de productos que quiero comprar para poder elegir más de uno en caso necesario</td>
-    <td></td>
+    <td>Como usuario de PeTinder, quiero poder elegir la cantidad de productos que quiero comprar para poder elegir más de uno en caso necesario</td>
+    <td>2</td>
     <td>2</td>
  </tr>  
   <tr>
     <td>18</td>
     <td>Como usuario de PeTinder, quiero ver cuando un producto agotado ha repuesto su stock para saber cuándo puedo comprar dicho producto en la tienda</td>
-    <td></td>
+    <td>2</td>
     <td>2</td>
  </tr>  
   <tr>
     <td>19</td>
     <td>Como usuario de PeTinder, quiero poder acceder a una vista detallada de las características de un producto en concreto</td>
-    <td></td>
+    <td>1</td>
     <td>2</td>
  </tr>  
   <tr>
