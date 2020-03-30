@@ -102,7 +102,7 @@ Las historias de usuario se dividirán en 2 grupos: <br><br>
  </tr> 
   <tr>
     <td>11</td>
-    <td>Como usuario de PeTinder, quiero que se vea reflejado el estado de una oferta de apareamiento</td>
+    <td>Como usuario de PeTinder, quiero que se vea reflejado el estado de una cita</td>
     <td>1</td>
     <td>1</td>
  </tr>
