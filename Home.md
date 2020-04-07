@@ -24,7 +24,3 @@ En paralelo, se realiza otro sistema de tienda, que permite realizar compras de 
     <td>Félix</td>
 </tr>
 </table>
-<h1 align="center">Organización del trabajo</h1>
-Las historias de usuario se dividirán en 2 grupos: <br><br>
-1. Luis Pardo & José María Fernández, realizando las primeras 12 historias de usuario <br>
-2. Félix Jiménez & Gonzalo Fernández realizando las segundas 10 historias de usuario
