@@ -147,7 +147,7 @@
                 <p>Prueba</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/13">task-013</a></h2>
-        <p><strong>Como<strong> usuario de PeTinder, <strong>quiero</strong> ver un listado de las reservas que he hecho <strong>para</strong> llevar un historial de las mismas.</p>
+        <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> ver un listado de las reservas que he hecho <strong>para</strong> llevar un historial de las mismas.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Prueba</<p>
