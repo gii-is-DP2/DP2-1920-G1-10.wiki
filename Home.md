@@ -1,6 +1,6 @@
 <h1 align="center">Introducción</h1>
-<p>PeTinder, es una plataforma que se centra en el cruce de mascotas en la que los usuarios pueden concertar citas. 
-En paralelo, se realiza otro sistema de tienda, que permite realizar compras de productos disponibles en la misma.</p>
+<p>PeTinder es una extensión de la plataforma Petclinic, que se centra en el cruce de mascotas en la que los usuarios pueden concertar citas. 
+En la misma aplicación, se realiza un sistema de tienda, que permite catalogar los productos disponibles en la tienda y realizar reservas de los mismos.</p>
 <h1 align="center">Miembros del Equipo G1-10</h1>
 <table>
   <tr>
