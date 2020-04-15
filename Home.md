@@ -40,7 +40,7 @@
 <h1 align="center">Historias de Usuario</h1>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/1">task-001</a></h2>
         <p>Como usuario de PeTinder, quiero poder crear una oferta de apareamiento para que otros usuarios puedan concertar una cita conmigo.</p>
-    <a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/2">task-002</a>
-    <a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/3">task-003</a>
-    <a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/4">task-004</a>
-    <a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/5">task-005</a>
+    <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/2">task-002</a></h2>
+    <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/3">task-003</a></h2>
+    <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/4">task-004</a></h2>
+    <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/5">task-005</a></h2>
