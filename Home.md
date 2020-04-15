@@ -43,36 +43,36 @@
         <strong>para</strong> que otros usuarios puedan concertar una cita conmigo.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Intento crear una oferta de apareamiento y la creo sin problemas.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>Intento crear una oferta de apareamiento y no me deja porque no tengo mascotas registradas.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/2">task-002</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> una lista de resultados cuando acceda a la 
         <strong>parte</strong> de ofertas de apareamiento, para ver los animales disponibles.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Accedo al apartado de ofertas y veo las de los 3 perros Frozy, Dartacán y Luna, el hámster Bolita y la el pájaro Hawk.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>Accedo al apartado de ofertas y no veo resultados, puesto que no hay ninguna.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/3">task-003</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> una opción de eliminar mi oferta de                 
         apareamiento <strong>para</strong> que deje de estar disponible cuando ya no quiera cruzar a mi mascota.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Elimino la oferta de apareamiento sin problemas.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>Intento eliminar una oferta de apareamiento pero no puedo porque no es mía.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/4">task-004</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> ver la información completa relevante del 
         animal que elija <strong>para</strong> determinar si es un buen candidato para mi mascota.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Accedo a la información de una mascota y veo toda su información.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>Como usuario sin iniciar sesión, intento acceder a una mascota en el apartado de las ofertas y no me deja ver ningún resultado.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/5">task-005</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> un botón de concertar cita 
@@ -80,63 +80,63 @@
         mascotas.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Elijo la opción de concertar una cita y me deja elegir una lista de mis mascotas para elegir la que quiero cruzar.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>Elijo la opción de concertar cita y no me deja elegir mascota porque no tengo ninguna compatible.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/6">task-006</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> que salga una lista de mis mascotas 
         compatibles con la que he elegido <strong>para</strong> determinar cuál quiero cruzar.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Elijo una mascota para concertar una cita y me sale la lista para elegir la mía, con mis mascotas compatibles.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>Elijo una mascota para concertar una cita y no me deja elegir ninguna porque son todas demasiado mayores.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/7">task-007</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> un botón de aceptar en una cita 
         <strong>para</strong> poder cerrar el trato y cruzar las mascotas.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Pulso el botón de aceptar y la cita queda establecida.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>Pulso el botón de aceptar y me sale error, porque he elegido una fecha en el pasado.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/8">task-008</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> un botón de rechazar en una cita 
         <strong>para</strong> poder decidir si no es adecuada para mi mascota.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Rechazo la cita y el sistema me la deja de mostrar.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>Rechazo la cita y el sistema la sigue mostrando como pendiente.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/9">task-009</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> que se vea reflejado el estado de una cita 
         <strong>para</strong> saber si ha sido aceptada, rechazada o sigue en pendiente.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Miro una cita aceptada y el sistema me indica que está aceptada.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>Miro una cita aceptada y el sistema no me dice que esté aceptada ni pendiente.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/10">task-010</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> una lista de resultados cuando acceda a la 
         parte de Tienda, <strong>para</strong> ver los disponibles.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Accedo a la tienda y veo los productos disponibles.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>Accedo a la tienda y no hay productos.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/11">task-011</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> un botón de reservar producto 
         <strong>para</strong>, en caso de que haya en stock, se me reserve una (o varias) unidad(es).</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Reservo un producto y luego procedo a su adquisición, aunque no queden unidades.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>Reservo un producto y luego no puedo adquirirlo porque se han acabado las unidades.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/12">task-012</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> poder elegir la cantidad de productos que quiero reservar <strong>para</strong> poder elegir más de uno en caso necesario.</p>
