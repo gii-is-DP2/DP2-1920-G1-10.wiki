@@ -39,8 +39,13 @@
 </ul>
 <h1 align="center">Historias de Usuario</h1>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/1">task-001</a></h2>
-        <p>Como usuario de PeTinder, quiero poder crear una oferta de apareamiento para que otros usuarios puedan concertar una cita conmigo.</p>
+        <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> poder crear una oferta de apareamiento 
+        <strong>para</strong> que otros usuarios puedan concertar una cita conmigo.</p>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/2">task-002</a></h2>
+        <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> una lista de resultados cuando acceda a la 
+        <strong>parte</strong> de ofertas de apareamiento, para ver los animales disponibles.</p>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/3">task-003</a></h2>
+        <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> una opción de eliminar mi oferta de                 
+        apareamiento <strong>para</strong> que deje de estar disponible cuando ya no quiera cruzar a mi mascota</p>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/4">task-004</a></h2>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/5">task-005</a></h2>
