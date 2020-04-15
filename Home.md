@@ -1,10 +1,11 @@
 <h1 align="center">Índice</h1>
-1. <p>Introducción</p>
-2. <p>Miembros del Equipo G1-10</p>
-3. <p>Entidades a añadir</p>
-4. <p>Historias de Usuario</p>
+1. Introducción
+2. Miembros del Equipo G1-10
+3. Entidades a añadir
+4. Historias de Usuario
+<h1 align="center">1. Introducción</h1>
 <p>PeTinder es una extensión de la plataforma Petclinic, que se centra en el cruce de mascotas en la que los usuarios pueden concertar citas.<br>En la misma aplicación, se realiza un sistema de tienda, que permite catalogar los productos disponibles en la tienda y realizar reservas de los mismos.</p>
-<h1 align="center">Miembros del Equipo G1-10</h1>
+<h1 align="center">2. Miembros del Equipo G1-10</h1>
 <table>
   <tr>
     <th>Apellidos</th>
@@ -28,7 +29,7 @@
 </tr>
 </table>
 
-<h1 align="center">Entidades a añadir</h1>
+<h1 align="center">3. Entidades a añadir</h1>
 <ul>
     <li>Producto</li>
         <p>La entidad de producto representa los productos que se encuentran disponibles en la tienda. Si no están disponibles, se podrán realizar reservas.</p>
@@ -41,7 +42,7 @@
     <li>Factura</li>
         <p style:"margin-top:5%">La función principal de la factura es la entrega de un recibo de una reserva.</p>
 </ul>
-<h1 align="center">Historias de Usuario</h1>
+<h1 align="center">4. Historias de Usuario</h1>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/1">task-001</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> poder crear una oferta de apareamiento 
         <strong>para</strong> que otros usuarios puedan concertar una cita conmigo.</p>
