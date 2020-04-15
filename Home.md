@@ -23,3 +23,12 @@
     <td>Félix</td>
 </tr>
 </table>
+
+<h1 align="center">Entidades a añadir</h1>
+<ul>
+    <li>Producto</li><br>
+    <li>MatingOffer</li>
+    <li>Cita</li>
+    <li>Booking</li>
+    <li>Factura</li>
+</ul>
