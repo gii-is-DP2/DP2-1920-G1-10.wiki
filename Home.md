@@ -1,8 +1,8 @@
 <h1 align="center">Índice</h1>
-1. Introducción
-2. Miembros del Equipo G1-10
-3. Entidades a añadir
-4. Historias de Usuario
+1. Introducción<br>
+2. Miembros del Equipo G1-10<br>
+3. Entidades a añadir<br>
+4. Historias de Usuario<br>
 <h1 align="center">1. Introducción</h1>
 <p>PeTinder es una extensión de la plataforma Petclinic, que se centra en el cruce de mascotas en la que los usuarios pueden concertar citas.<br>En la misma aplicación, se realiza un sistema de tienda, que permite catalogar los productos disponibles en la tienda y realizar reservas de los mismos.</p>
 <h1 align="center">2. Miembros del Equipo G1-10</h1>
