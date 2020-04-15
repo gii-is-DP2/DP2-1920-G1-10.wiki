@@ -1,1 +1,1 @@
-                                         Sevilla - Diseño y Pruebas 2     Curso 19/20
+                     SEVILLA - DISEÑO Y PRUEBAS 2                               CURSO 19/20
