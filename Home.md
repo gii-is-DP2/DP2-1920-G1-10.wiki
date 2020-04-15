@@ -37,3 +37,7 @@
     <li>Factura</li>
         <p style:"margin-top:5%">La función principal de la factura es la entrega de un recibo de una reserva.</p>
 </ul>
+<h1 align="center">Historias de Usuario</h1>
+<strong>
+    <a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/1">task-001</a>
+</strong>
