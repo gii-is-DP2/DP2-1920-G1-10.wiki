@@ -1,1 +1,1 @@
-<p style = "text-align:center">Sevilla - Diseño y Pruebas 2, curso 19/20</p>
+<p style = "margin-left:20px;">Sevilla - Diseño y Pruebas 2</p>Curso 19/20
