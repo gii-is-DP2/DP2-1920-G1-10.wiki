@@ -41,6 +41,10 @@
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/1">task-001</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> poder crear una oferta de apareamiento 
         <strong>para</strong> que otros usuarios puedan concertar una cita conmigo.</p>
+        <ul>
+            <li><h3>Casos Positivos</h3></li>
+            <li><h3>Casos Negativos</h3></li>
+        </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/2">task-002</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> una lista de resultados cuando acceda a la 
         <strong>parte</strong> de ofertas de apareamiento, para ver los animales disponibles.</p>
