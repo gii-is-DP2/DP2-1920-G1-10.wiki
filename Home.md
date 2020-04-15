@@ -50,8 +50,34 @@
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/2">task-002</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> una lista de resultados cuando acceda a la 
         <strong>parte</strong> de ofertas de apareamiento, para ver los animales disponibles.</p>
+        <ul>
+            <li><h3>Casos Positivos</h3></li>
+                <p>Prueba</<p>
+            <li><h3>Casos Negativos</h3></li>
+                <p>Prueba</<p>
+        </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/3">task-003</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> una opción de eliminar mi oferta de                 
         apareamiento <strong>para</strong> que deje de estar disponible cuando ya no quiera cruzar a mi mascota</p>
+        <ul>
+            <li><h3>Casos Positivos</h3></li>
+                <p>Prueba</<p>
+            <li><h3>Casos Negativos</h3></li>
+                <p>Prueba</<p>
+        </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/4">task-004</a></h2>
+        <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> ver la información completa relevante del animal que elija <strong>para</strong> determinar si es un buen candidato para mi mascota</p>
+        <ul>
+            <li><h3>Casos Positivos</h3></li>
+                <p>Prueba</<p>
+            <li><h3>Casos Negativos</h3></li>
+                <p>Prueba</<p>
+        </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/5">task-005</a></h2>
+        <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> un botón de concertar cita <strong>para</strong> poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas</p>
+        <ul>
+            <li><h3>Casos Positivos</h3></li>
+                <p>Prueba</<p>
+            <li><h3>Casos Negativos</h3></li>
+                <p>Prueba</<p>
+        </ul>
