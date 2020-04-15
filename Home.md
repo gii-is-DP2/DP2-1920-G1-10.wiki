@@ -66,7 +66,8 @@
                 <p>Prueba</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/4">task-004</a></h2>
-        <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> ver la información completa relevante del animal que elija <strong>para</strong> determinar si es un buen candidato para mi mascota</p>
+        <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> ver la información completa relevante del 
+        animal que elija <strong>para</strong> determinar si es un buen candidato para mi mascota</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Prueba</<p>
@@ -74,7 +75,44 @@
                 <p>Prueba</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/5">task-005</a></h2>
-        <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> un botón de concertar cita <strong>para</strong> poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas</p>
+        <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> un botón de concertar cita 
+        <strong>para</strong> poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras 
+        mascotas</p>
+        <ul>
+            <li><h3>Casos Positivos</h3></li>
+                <p>Prueba</<p>
+            <li><h3>Casos Negativos</h3></li>
+                <p>Prueba</<p>
+        </ul>
+    <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/6">task-006</a></h2>
+        <p>Como usuario de PeTinder, quiero que salga una lista de mis mascotas compatibles con la que he elegido para 
+        determinar cuál quiero cruzar</p>
+        <ul>
+            <li><h3>Casos Positivos</h3></li>
+                <p>Prueba</<p>
+            <li><h3>Casos Negativos</h3></li>
+                <p>Prueba</<p>
+        </ul>
+    <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/7">task-007</a></h2>
+        <p>Como usuario de PeTinder, quiero un botón de aceptar en una cita para poder cerrar el trato y cruzar las 
+        mascotas</p>
+        <ul>
+            <li><h3>Casos Positivos</h3></li>
+                <p>Prueba</<p>
+            <li><h3>Casos Negativos</h3></li>
+                <p>Prueba</<p>
+        </ul>
+    <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/8">task-008</a></h2>
+        <p>Como usuario de PeTinder, quiero un botón de rechazar en una cita para poder decidir si no es adecuada para mi 
+        mascota</p>
+        <ul>
+            <li><h3>Casos Positivos</h3></li>
+                <p>Prueba</<p>
+            <li><h3>Casos Negativos</h3></li>
+                <p>Prueba</<p>
+        </ul>
+    <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/9">task-009</a></h2>
+        <p>Como usuario de PeTinder, quiero que se vea reflejado el estado de una cita</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Prueba</<p>
