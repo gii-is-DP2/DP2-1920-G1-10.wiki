@@ -38,7 +38,7 @@
         <p style:"margin-top:5%">La función principal de la factura es la entrega de un recibo de una reserva.</p>
 </ul>
 <h1 align="center">Historias de Usuario</h1>
-    <a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/1"><h2>task-001</h2></a>
+    <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/1">task-001</a></h2>
         <p>Como usuario de PeTinder, quiero poder crear una oferta de apareamiento para que otros usuarios puedan concertar una cita conmigo.</p>
     <a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/2">task-002</a>
     <a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/3">task-003</a>
