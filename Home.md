@@ -26,14 +26,14 @@
 
 <h1 align="center">Entidades a añadir</h1>
 <ul>
-    <li>Producto</li><br>
+    <li>Producto</li>
         <p>La entidad de producto representa los productos que se encuentran disponibles en la tienda. Si no están disponibles, se podrán realizar reservas.</p>
-    <li>MatingOffer</li><br>
+    <li>MatingOffer</li>
         <p>La entidad matingOffer será la responsable de ofertas de apareamiento de una mascota. Gracias a estas se podrán concertar citas con vistas al apareamiento.</p>
-    <li>Cita</li><br>
+    <li>Cita</li>
         <p>Esta entidad se encargará de concertar los encuentros entre las mascotas, especificando datos como la fecha o el lugar entre otros.</p>
-    <li>Booking</li><br>
+    <li>Booking</li>
         <p>La entidad de reservas es responsable de realizar la reserva del/de los objetos pertinentes a reservar por un cliente.</p>
-    <li>Factura</li><br>
-        <p>La función principal de la factura es la entrega de un recibo de una reserva.</p>
+    <li>Factura</li>
+        <p style:"margin-top:5%">La función principal de la factura es la entrega de un recibo de una reserva.</p>
 </ul>
