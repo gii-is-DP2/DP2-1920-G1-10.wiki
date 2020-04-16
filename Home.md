@@ -147,25 +147,25 @@
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> poder elegir la cantidad de productos que quiero reservar <strong>para</strong> poder elegir más de uno en caso necesario.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Reservo 4 unidades de un producto.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>Intento reservar 4 unidades de un producto pero no me deja porque solo hay 3.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/13">task-013</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> ver un listado de las reservas que he hecho <strong>para</strong> llevar un historial de las mismas.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Accedo a mi listado de reservas y veo 3 reservas que he hecho, que son champú, una correa y spray antipulgas.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>Accedo a mi listado de reservas y no muestra nada porque no he hecho reservas.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/14">task-014</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> poder eliminar una reserva <strong>para</strong> poder ver con claridad las actuales.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Elimino la reserva del champú.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>No me deja eliminar una reserva si no soy el usuario que hizo dicha reserva.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/15">task-015</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> reservar productos que estén agotados <strong>para</strong> tenerlos a mi disposición cuanto antes.</p>
@@ -179,23 +179,23 @@
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> poder acceder a una vista detallada de las características de un producto en concreto <strong>para</strong> tener una idea visual del producto que voy a reservar.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
-            <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>Accedo a la vista de un producto y veo sus características.</<p>
+            <li><h3></h3></li>
+                <p>Accedo a la vista de un producto y no me la muestra porque se ha agotado.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/17">task-017</a></h2>
         <p><strong>Como</strong> administrador de PetClinic, <strong>quiero</strong> una funcionalidad que me permita crear productos <strong>para</strong> dar a conocer el stock al público.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Creo un producto exitosamente.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>No puedo crear un producto porque no soy administrador.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/18">task-018</a></h2>
         <p><strong>Como</strong> administrador de PetClinic, <strong>quiero</strong> una funcionalidad que me permita eliminar productos <strong>para</strong> deshacerme de ellos si fuese necesario.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Elimino un producto exitosamente.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>No puedo eliminar un producto porque no soy administrador.</<p>
         </ul>
