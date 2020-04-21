@@ -199,3 +199,35 @@
             <li><h3>Casos Negativos</h3></li>
                 <p>No puedo eliminar un producto porque no soy administrador.</<p>
         </ul>
+<h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/19">task-019</a></h2>
+        <p><strong>Como</strong> usuario de Petinder, <strong>quiero</strong> poder realizar una factura de mi reserva <strong>para</strong> poder visualizar el coste de la reserva.</p>
+        <ul>
+            <li><h3>Casos Positivos</h3></li>
+                <p></<p>
+            <li><h3>Casos Negativos</h3></li>
+                <p></<p>
+        </ul>
+<h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/20">task-020</a></h2>
+        <p><strong>Como</strong> usuario de Petinder, <strong>quiero</strong> poder eliminar una factura de una reserva <strong>para</strong> poder visualizar el resto de reservas de forma más clara.</p>
+        <ul>
+            <li><h3>Casos Positivos</h3></li>
+                <p></<p>
+            <li><h3>Casos Negativos</h3></li>
+                <p></<p>
+        </ul>
+<h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/21">task-021</a></h2>
+        <p><strong>Como</strong> usuario de Petinder, <strong>quiero</strong> poder listar las facturas de mis reservas <strong>para</strong> poder visualizarlas todas juntas.</p>
+        <ul>
+            <li><h3>Casos Positivos</h3></li>
+                <p></<p>
+            <li><h3>Casos Negativos</h3></li>
+                <p></<p>
+        </ul>
+<h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/22">task-022</a></h2>
+        <p><strong>Como</strong> usuario de Petinder, <strong>quiero</strong> poder visualizar los detalles de una factura de una reserva que haya hecho <strong>para</strong> poder visualizar todos los datos de dicha reserva.</p>
+        <ul>
+            <li><h3>Casos Positivos</h3></li>
+                <p></<p>
+            <li><h3>Casos Negativos</h3></li>
+                <p></<p>
+        </ul>
