@@ -231,4 +231,6 @@
             <li><h3>Casos Negativos</h3></li>
                 <p></<p>
         </ul>
-<h1>Sprint 1</h1>
+<h1 text-align="center">Sprint 1</h1>
+<h1 text-align="center">Sprint 2</h1>
+<h1 text-align="center">Sprint 3</h1>
