@@ -57,7 +57,7 @@
         <strong>parte</strong> de ofertas de apareamiento, para ver los animales disponibles.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Accedo al apartado de ofertas y veo las de los 3 perros Frozy, Dartacán y Luna, el hámster Bolita y la el pájaro Hawk.</<p>
+                <p>Accedo al apartado de ofertas y veo las del gato Leo, el hamster Basil, la perra Rosy, el pájaro Lucky, la perra Jewel y el gato pruebaMasc</<p>
             <li><h3>Casos Negativos</h3></li>
                 <p>Accedo al apartado de ofertas y no veo resultados, puesto que no hay ninguna.</<p>
         </ul>
