@@ -59,7 +59,7 @@
             <li><h3>Casos Positivos</h3></li>
                 <p>Accedo al apartado de ofertas y veo las del gato Leo, el hamster Basil, la perra Rosy, el pájaro Lucky, la perra Jewel y el gato pruebaMasc</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Accedo al apartado de ofertas y no veo resultados, puesto que no hay ninguna.</<p>
+                <p>Accedo al apartado de ofertas y me redirige a la página de Login, puesto que no he iniciado sesión.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/3">task-003</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> una opción de eliminar mi oferta de                 
@@ -132,7 +132,7 @@
             <li><h3>Casos Positivos</h3></li>
                 <p>Accedo a la tienda y veo los productos disponibles.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Accedo a la tienda y no hay productos.</<p>
+                <p>Accedo a la tienda y me redirige a la página de Login, puesto que no estoy logueado</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/11">task-011</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> un botón de reservar producto 
