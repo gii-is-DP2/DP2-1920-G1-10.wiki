@@ -128,7 +128,7 @@
                 <p>Accedo al apartado de ofertas y me redirige a la página de Login, puesto que no he iniciado sesión.</p>
 <table>
   <tr>
-    <th><strong>Mating Offer y Mascota</strong></th>
+    <th><strong>Mating Offer</strong></th>
     <th>Datos de Entrada</th>
     <th>Salida</th>
   </tr>
@@ -165,6 +165,38 @@
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Elimino la oferta de apareamiento sin problemas.</<p>
+<table>
+  <tr>
+    <th><strong>Mating Offer</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre de la mascota</td>
+    <td>pruebaMasc</td>
+    <td>null</td>
+  </tr>
+<tr>
+    <td>Descripción de la oferta</td>
+    <td>Muy manso</td>
+    <td>null</td>
+  </tr>
+<tr>
+    <td>Tipo de la mascota</td>
+    <td>cat</td>
+    <td>null</td>
+  </tr>
+<tr>
+    <td>Actions</td>
+    <td>Delete</td>
+    <td>null</td>
+  </tr>
+<tr>
+    <td>Detalles</td>
+    <td>Entrar</td>
+    <td>null</td>
+  </tr>
+</table>
             <li><h3>Casos Negativos</h3></li>
                 <p>Intento eliminar una oferta de apareamiento pero no puedo porque no es mía.</<p>
         </ul>
