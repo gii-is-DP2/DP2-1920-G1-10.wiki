@@ -460,8 +460,40 @@
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Accedo a la vista de un producto y veo sus características.</<p>
+<table>
+  <tr>
+    <th><strong>Producto</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre del producto</td>
+    <td>-</td>
+    <td>Champú Para Perros</td>
+  </tr>
+<tr>
+    <td>Descripción del producto</td>
+    <td>-</td>
+    <td>Champú para perros esencia de aloe</td>
+  </tr>
+<tr>
+    <td>Precio del producto</td>
+    <td></td>
+    <td>9.6</td>
+  </tr>
+<tr>
+    <td>Stock</td>
+    <td>-</td>
+    <td>30</td>
+  </tr>
+<tr>
+    <td>Imagen</td>
+    <td>https://www.tupienso.com/image/data/satisfaction/satisfaction-adult-medium.jpg</td>
+    <td>https://www.tupienso.com/image/data/satisfaction/satisfaction-adult-medium.jpg</td>
+  </tr>
+</table>
             <li><h3>Casos Negativos</h3></li>
-                <p>Accedo a la vista de un producto y no me la muestra porque se ha agotado.</<p>
+                <p>No puedo acceder ya que no estoy logueado</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/17">task-017</a></h2>
         <p><strong>Como</strong> administrador de PetClinic, <strong>quiero</strong> una funcionalidad que me permita crear productos <strong>para</strong> dar a conocer el stock al público.</p>
