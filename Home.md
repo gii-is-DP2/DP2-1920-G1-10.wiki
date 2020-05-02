@@ -54,25 +54,31 @@
 <table>
   <tr>
     <th>Entidad</th>
-    <th>Entrada</th>
-    <th>Salida</th>
+    <th>Datos</th>
   </tr>
   <tr>
-    <td>Mating Offer</td>
-    <td text-align = "center">-</td>
+    <td><strong>Mating Offer</strong></td>
     <td text-align = "center">-</td>
   </tr>
 <tr>
-    <td>Pardo López</td>
-    <td>Luis</td>
+    <td>Nombre de la oferta</td>
+    <td>pruebaFem</td>
   </tr>
 <tr>
-    <td>Fernández de la Torre</td>
-    <td>Gonzalo</td>
+    <td>Nombre de la mascota</td>
+    <td>pruebaFem</td>
 </tr>
 <tr>
-    <td>Jiménez González</td>
-    <td>Félix</td>
+    <td>Descripción de la oferta</td>
+    <td>New Offer Success</td>
+</tr>
+<tr>
+    <td>Tipo de la mascota</td>
+    <td>1 (Gato)</td>
+</tr>
+<tr>
+    <td>Género de la mascota</td>
+    <td>Femenino</td>
 </tr>
 </table>
         </ul>
@@ -204,7 +210,7 @@
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Accedo a la vista de un producto y veo sus características.</<p>
-            <li><h3></h3></li>
+            <li><h3>Casos Negativos</h3></li>
                 <p>Accedo a la vista de un producto y no me la muestra porque se ha agotado.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/17">task-017</a></h2>
