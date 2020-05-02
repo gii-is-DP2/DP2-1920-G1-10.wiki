@@ -199,6 +199,38 @@
 </table>
             <li><h3>Casos Negativos</h3></li>
                 <p>Intento eliminar una oferta de apareamiento pero no puedo porque no es mía.</<p>
+<table>
+  <tr>
+    <th><strong>Mating Offer</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre de la mascota</td>
+    <td>pruebaMasc</td>
+    <td>pruebaMasc</td>
+  </tr>
+<tr>
+    <td>Descripción de la oferta</td>
+    <td>Muy manso</td>
+    <td>Muy manso</td>
+  </tr>
+<tr>
+    <td>Tipo de la mascota</td>
+    <td>cat</td>
+    <td>cat</td>
+  </tr>
+<tr>
+    <td>Actions</td>
+    <td>Delete</td>
+    <td>Delete</td>
+  </tr>
+<tr>
+    <td>Detalles</td>
+    <td>Entrar</td>
+    <td>Entrar</td>
+  </tr>
+</table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/4">task-004</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> ver la información completa relevante del 
