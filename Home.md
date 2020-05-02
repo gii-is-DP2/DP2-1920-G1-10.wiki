@@ -238,8 +238,52 @@
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Accedo a la información de una mascota y veo toda su información.</<p>
+<table>
+  <tr>
+    <th><strong>Mating Offer, Cita y Mascota</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre de la mascota</td>
+    <td>Leo</td>
+    <td>Leo</td>
+  </tr>
+<tr>
+    <td>Descripción de la oferta</td>
+    <td>Pequeño y Peludo</td>
+    <td>Pequeño y Peludo</td>
+  </tr>
+<tr>
+    <td>Citas</td>
+    <td>-</td>
+    <td>Listado de Citas, con información de la mascota</td>
+  </tr>
+</table>
             <li><h3>Casos Negativos</h3></li>
                 <p>Como usuario sin iniciar sesión, intento acceder a una mascota en el apartado de las ofertas y no me deja ver ningún resultado.</<p>
+<table>
+  <tr>
+    <th><strong>Mating Offer, Cita y Mascota</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre de la mascota</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Descripción de la oferta</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Citas</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+</table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/5">task-005</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> un botón de concertar cita 
@@ -289,12 +333,86 @@
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/10">task-010</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> una lista de resultados cuando acceda a la 
-        parte de Tienda, <strong>para</strong> ver los disponibles.</p>
+        parte de Tienda, <strong>para</strong> ver los productos disponibles.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Accedo a la tienda y veo los productos disponibles.</<p>
+<table>
+  <tr>
+    <th><strong>Producto y Booking</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre del producto</td>
+    <td>-</td>
+    <td>{Champú para perros, Arnés Challenger Roca, Benevo Para Gatos y Perros, Funda Para Cama de Perro, Kong Papi S}</td>
+  </tr>
+<tr>
+    <td>Descripción del producto</td>
+    <td>-</td>
+    <td>{Champú para perros esencia de aloe, Diseñado para trabajos verticales y en altura, Lata de comida vegana y saludable para gatos y perros, Características de la Funda para cama de perro o animal domestico:Alto: 7 cm ± 1 cm., 	Diseñado para introducir comida en el interior y la mascota se entretenga sacándola}</td>
+  </tr>
+<tr>
+    <td>Precio del producto</td>
+    <td>-</td>
+    <td>{9.6, 138.25, 4.29, 19.0, 4.49}</td>
+  </tr>
+<tr>
+    <td>Stock</td>
+    <td>-</td>
+    <td>{30,20,200,45,60}</td>
+  </tr>
+<tr>
+    <td>Enlace a reserva</td>
+    <td>-</td>
+    <td>{Book}</td>
+  </tr>
+<tr>
+    <td>Delete</td>
+    <td>-</td>
+    <td>{Delete}</td>
+  </tr>
+</table>
             <li><h3>Casos Negativos</h3></li>
                 <p>Accedo a la tienda y me redirige a la página de Login, puesto que no estoy logueado</<p>
+<table>
+  <tr>
+    <th><strong>Producto y Booking</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre del producto</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Descripción del producto</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Precio del producto</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Stock</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Enlace a reserva</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Delete</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+</table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/11">task-011</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> un botón de reservar producto 
