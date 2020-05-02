@@ -468,49 +468,155 @@
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Creo un producto exitosamente.</<p>
+<table>
+  <tr>
+    <th><strong>Producto</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre del producto</td>
+    <td>Comida para perros</td>
+    <td>Comida para perros</td>
+  </tr>
+<tr>
+    <td>Descripción del producto</td>
+    <td>Nutrientes necesarios para tu mascota</td>
+    <td>Nutrientes necesarios para tu mascota</td>
+  </tr>
+<tr>
+    <td>Precio del producto</td>
+    <td>15</td>
+    <td>15</td>
+  </tr>
+<tr>
+    <td>Stock</td>
+    <td>30</td>
+    <td>30</td>
+  </tr>
+<tr>
+    <td>Url de la imagen</td>
+    <td>https://www.tupienso.com/image/data/satisfaction/satisfaction-adult-medium.jpg</td>
+    <td>https://www.tupienso.com/image/data/satisfaction/satisfaction-adult-medium.jpg</td>
+  </tr>
+</table>
             <li><h3>Casos Negativos</h3></li>
                 <p>No puedo crear un producto porque no soy administrador.</<p>
+<table>
+  <tr>
+    <th><strong>Producto</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre del producto</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Descripción del producto</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Precio del producto</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Stock</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Url de la imagen</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+</table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/18">task-018</a></h2>
         <p><strong>Como</strong> administrador de PetClinic, <strong>quiero</strong> una funcionalidad que me permita eliminar productos <strong>para</strong> deshacerme de ellos si fuese necesario.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Elimino un producto exitosamente.</<p>
+<table>
+  <tr>
+    <th><strong>Producto y Booking</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre del producto</td>
+    <td>Champú Para Perros</td>
+    <td>null</td>
+  </tr>
+<tr>
+    <td>Descripción del producto</td>
+    <td>Champú para perros esencia de aloe</td>
+    <td>null</td>
+  </tr>
+<tr>
+    <td>Precio del producto</td>
+    <td>9.6</td>
+    <td>null</td>
+  </tr>
+<tr>
+    <td>Stock</td>
+    <td>30</td>
+    <td>null</td>
+  </tr>
+<tr>
+    <td>Enlace a reserva</td>
+    <td>Book</td>
+    <td>null</td>
+  </tr>
+<tr>
+    <td>Delete</td>
+    <td>Delete</td>
+    <td>null</td>
+  </tr>
+</table>
             <li><h3>Casos Negativos</h3></li>
                 <p>No puedo eliminar un producto porque no soy administrador.</<p>
         </ul>
-<h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/19">task-019</a></h2>
-        <p><strong>Como</strong> usuario de Petinder, <strong>quiero</strong> poder realizar una factura de mi reserva <strong>para</strong> poder visualizar el coste de la reserva.</p>
-        <ul>
-            <li><h3>Casos Positivos</h3></li>
-                <p></<p>
-            <li><h3>Casos Negativos</h3></li>
-                <p></<p>
-        </ul>
-<h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/20">task-020</a></h2>
-        <p><strong>Como</strong> usuario de Petinder, <strong>quiero</strong> poder eliminar una factura de una reserva <strong>para</strong> poder visualizar el resto de reservas de forma más clara.</p>
-        <ul>
-            <li><h3>Casos Positivos</h3></li>
-                <p></<p>
-            <li><h3>Casos Negativos</h3></li>
-                <p></<p>
-        </ul>
-<h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/21">task-021</a></h2>
-        <p><strong>Como</strong> usuario de Petinder, <strong>quiero</strong> poder listar las facturas de mis reservas <strong>para</strong> poder visualizarlas todas juntas.</p>
-        <ul>
-            <li><h3>Casos Positivos</h3></li>
-                <p></<p>
-            <li><h3>Casos Negativos</h3></li>
-                <p></<p>
-        </ul>
-<h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/22">task-022</a></h2>
-        <p><strong>Como</strong> usuario de Petinder, <strong>quiero</strong> poder visualizar los detalles de una factura de una reserva que haya hecho <strong>para</strong> poder visualizar todos los datos de dicha reserva.</p>
-        <ul>
-            <li><h3>Casos Positivos</h3></li>
-                <p></<p>
-            <li><h3>Casos Negativos</h3></li>
-                <p></<p>
-        </ul>
+<table>
+  <tr>
+    <th><strong>Producto y Booking</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre del producto</td>
+    <td>Champú Para Perros</td>
+    <td>Champú Para Perros</td>
+  </tr>
+<tr>
+    <td>Descripción del producto</td>
+    <td>Champú para perros esencia de aloe</td>
+    <td>Champú para perros esencia de aloe</td>
+  </tr>
+<tr>
+    <td>Precio del producto</td>
+    <td>9.6</td>
+    <td>9.6</td>
+  </tr>
+<tr>
+    <td>Stock</td>
+    <td>30</td>
+    <td>30</td>
+  </tr>
+<tr>
+    <td>Enlace a reserva</td>
+    <td>Book</td>
+    <td>Book</td>
+  </tr>
+<tr>
+    <td>Delete</td>
+    <td>Delete</td>
+    <td>Delete</td>
+  </tr>
+</table>
 <h1 align="center">Sprint 1</h1>
 <h1 align="center">Sprint 2</h1>
 <h1 align="center">Sprint 3</h1>
