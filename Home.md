@@ -51,12 +51,8 @@
                 <p>Intento crear una oferta de apareamiento y la creo sin problemas.</<p>
 <table>
   <tr>
-    <th>Entidad</th>
+    <th><strong>Mating Offer</strong></th>
     <th>Datos</th>
-  </tr>
-  <tr>
-    <td><strong>Mating Offer</strong></td>
-    <td text-align = "center">-</td>
   </tr>
 <tr>
     <td>Nombre de la oferta</td>
