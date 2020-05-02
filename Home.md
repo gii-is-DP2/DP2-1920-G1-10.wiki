@@ -51,6 +51,30 @@
                 <p>Intento crear una oferta de apareamiento y la creo sin problemas.</<p>
             <li><h3>Casos Negativos</h3></li>
                 <p>Intento crear una oferta de apareamiento y no me deja porque no tengo mascotas registradas.</<p>
+<table>
+  <tr>
+    <th>Entidad</th>
+    <th>Entrada</th>
+    <th>Salida</th>
+  </tr>
+  <tr>
+    <td>Mating Offer</td>
+    <td text-align = "center">-</td>
+    <td text-align = "center">-</td>
+  </tr>
+<tr>
+    <td>Pardo López</td>
+    <td>Luis</td>
+  </tr>
+<tr>
+    <td>Fernández de la Torre</td>
+    <td>Gonzalo</td>
+</tr>
+<tr>
+    <td>Jiménez González</td>
+    <td>Félix</td>
+</tr>
+</table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/2">task-002</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> una lista de resultados cuando acceda a la 
