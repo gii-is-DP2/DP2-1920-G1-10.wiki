@@ -92,8 +92,72 @@
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Accedo al apartado de ofertas y veo las del gato Leo, el hamster Basil, la perra Rosy, el pájaro Lucky, la perra Jewel y el gato pruebaMasc</<p>
+<table>
+  <tr>
+    <th><strong>Mating Offer y Mascota</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre de la mascota</td>
+    <td>-</td>
+    <td>{Leo, Basil, Rosy, Lucky, Jewel, pruebaMasc}</td>
+  </tr>
+<tr>
+    <td>Descripción de la oferta</td>
+    <td>-</td>
+    <td>{Pequeño y peludo, Le gustan las pipas, Es muy seria, Huele a tabaco y berenjenas, Bombástica, Muy manso}</td>
+  </tr>
+<tr>
+    <td>Tipo de la mascota</td>
+    <td>-</td>
+    <td>{cat, hamster, dog, bird, dog, cat}</td>
+  </tr>
+<tr>
+    <td>Actions</td>
+    <td>-</td>
+    <td>{delete}</td>
+  </tr>
+<tr>
+    <td>Detalles</td>
+    <td>-</td>
+    <td>{entrar}</td>
+  </tr>
+</table>
             <li><h3>Casos Negativos</h3></li>
-                <p>Accedo al apartado de ofertas y me redirige a la página de Login, puesto que no he iniciado sesión.</<p>
+                <p>Accedo al apartado de ofertas y me redirige a la página de Login, puesto que no he iniciado sesión.</p>
+<table>
+  <tr>
+    <th><strong>Mating Offer y Mascota</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre de la mascota</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Descripción de la oferta</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Tipo de la mascota</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Actions</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Detalles</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+</table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/3">task-003</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> una opción de eliminar mi oferta de                 
