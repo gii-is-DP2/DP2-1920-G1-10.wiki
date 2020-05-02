@@ -48,36 +48,44 @@
         <strong>para</strong> que otros usuarios puedan concertar una cita conmigo.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Intento crear una oferta de apareamiento y la creo sin problemas.</<p>
+                <p>Intento crear una oferta de apareamiento y la creo sin problemas.</p>
 <table>
   <tr>
     <th><strong>Mating Offer</strong></th>
-    <th>Datos</th>
-  </tr>
-<tr>
-    <td>Nombre de la oferta</td>
-    <td>pruebaFem</td>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
   </tr>
 <tr>
     <td>Nombre de la mascota</td>
     <td>pruebaFem</td>
-</tr>
+    <td>pruebaFem</td>
+  </tr>
 <tr>
     <td>Descripción de la oferta</td>
     <td>New Offer Success</td>
-</tr>
-<tr>
-    <td>Tipo de la mascota</td>
-    <td>1 (Gato)</td>
-</tr>
-<tr>
-    <td>Género de la mascota</td>
-    <td>Femenino</td>
-</tr>
+    <td>New Offer Success</td>
+  </tr>
 </table>
             <li><h3>Casos Negativos</h3></li>
-                <p>Intento crear una oferta de apareamiento y no me deja porque no tengo mascotas registradas.</<p>
-        </ul>
+                <p>Intento crear una oferta de apareamiento y no me deja porque no tengo mascotas registradas.</<p>   
+<table>
+  <tr>
+    <th><strong>Mating Offer</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre de la mascota</td>
+    <td>pruebaFem</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Descripción de la oferta</td>
+    <td>New Offer Success</td>
+    <td>-</td>
+  </tr>
+</table>
+</ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/2">task-002</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> una lista de resultados cuando acceda a la 
         <strong>parte</strong> de ofertas de apareamiento, para ver los animales disponibles.</p>
