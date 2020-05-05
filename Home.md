@@ -473,22 +473,22 @@
   </tr>
 <tr>
     <td>Descripción del producto</td>
-    <td>-</td>
+    <td>Champú para perros esencia de aloe</td>
     <td>Champú para perros esencia de aloe</td>
   </tr>
 <tr>
     <td>Precio del producto</td>
-    <td></td>
+    <td>9.6</td>
     <td>9.6</td>
   </tr>
 <tr>
     <td>Stock</td>
-    <td>-</td>
+    <td>30</td>
     <td>30</td>
   </tr>
 <tr>
     <td>Imagen</td>
-    <td>https://www.tupienso.com/image/data/satisfaction/satisfaction-adult-medium.jpg</td>
+    <td>-</td>
     <td>https://www.tupienso.com/image/data/satisfaction/satisfaction-adult-medium.jpg</td>
   </tr>
 </table>
