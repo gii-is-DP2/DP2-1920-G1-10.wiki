@@ -293,7 +293,7 @@
             <li><h3>Casos Positivos</h3></li>
                 <p>Elijo la opción de concertar una cita y me deja elegir una lista de mis mascotas para elegir la que quiero cruzar.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Elijo la opción de concertar cita y no me deja elegir mascota porque no tengo ninguna compatible.</<p>
+                <p>Elijo la opción de concertar cita y no me deja porque intento concertar una cita con una mascota propia.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/6">task-006</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> que salga una lista de mis mascotas 
