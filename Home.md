@@ -419,17 +419,17 @@
         <strong>para</strong>, en caso de que haya en stock, se me reserve una (o varias) unidad(es).</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Reservo un producto y luego procedo a su adquisición, aunque no queden unidades.</<p>
+                <p>Reservo un producto y luego procedo a su adquisición.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Reservo un producto y luego no puedo adquirirlo porque se han acabado las unidades.</<p>
+                <p>He solicitado un producto pero no me deja adquirirlo porque he excedido las existencias.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/12">task-012</a></h2>
-        <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> poder elegir la cantidad de productos que quiero reservar <strong>para</strong> poder elegir más de uno en caso necesario.</p>
+        <p><strong>Como</strong> usuario de petinder, <strong>quiero</strong> que se pueda ver de una forma más visual cuando un producto se ha agotado y no se pueda reservar <strong>para</strong> que no me deje reservar un producto que no se encuentra disponible.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Reservo 4 unidades de un producto.</<p>
+                <p>El stock del producto está a cero, y no se puede reservar, además que se visualiza en color rojo el stock y el botón de "Sold out".</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Intento reservar 4 unidades de un producto pero no me deja porque solo hay 3.</<p>
+                <p>El stock es mayor que cero, por lo que se puede reservar.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/13">task-013</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> ver un listado de las reservas que he hecho <strong>para</strong> llevar un historial de las mismas.</p>
@@ -445,15 +445,15 @@
             <li><h3>Casos Positivos</h3></li>
                 <p>Elimino la reserva del champú.</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>No me deja eliminar una reserva si no soy el usuario que hizo dicha reserva.</<p>
+                <p>No me deja eliminar una reserva porque no estoy logueado.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/15">task-015</a></h2>
-        <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> reservar productos que estén agotados <strong>para</strong> tenerlos a mi disposición cuanto antes.</p>
+        <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> actualizar mis reservas.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Prueba</<p>
+                <p>Actualizo sin problema la reserva</<p>
             <li><h3>Casos Negativos</h3></li>
-                <p>Prueba</<p>
+                <p>No se realiza la actualización porque se incrementa el número de productos reservados y no hay existencias.</<p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/16">task-016</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> poder acceder a una vista detallada de las características de un producto en concreto <strong>para</strong> tener una idea visual del producto que voy a reservar.</p>
