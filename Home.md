@@ -610,6 +610,35 @@
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Reservo un producto y luego procedo a su adquisición.</<p>
+                             <table>
+  <tr>
+    <th><strong>Booking</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+    
+  </tr>
+<tr>
+    <td>Producto</td>
+    <td>-</td>
+    <td>Champu para perros</td>
+  </tr>
+<tr>
+    <td>Numero de productos</td>
+    <td>-</td>
+    <td>4</td>
+  </tr>
+<tr>
+    <td>Fecha</td>
+    <td>-</td>
+    <td>23-05-2019</td>
+  </tr>
+<tr>
+    <td>Actions</td>
+    <td>-</td>
+    <td>Delete</td>
+  </tr>
+
+</table>  
             <li><h3>Casos Negativos</h3></li>
                 <p>He solicitado un producto pero no me deja adquirirlo porque he excedido las existencias.</<p>
         </ul>
