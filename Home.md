@@ -692,7 +692,6 @@
       <td>Champú para perros esencia de aloe</td>
       <td>Champú para perros esencia de aloe</td>
 </tr>
-  
   <tr>
       <td>Precio</td>
       <td>9.6</td>
@@ -713,7 +712,6 @@
       <td>-</td>
       <td>Delete</td>
  </tr>
-
 </table>
             <li><h3>Casos Negativos</h3></li>
                 <p>El stock es mayor que cero, por lo que se puede reservar.</p>
@@ -722,7 +720,6 @@
       <th><strong>Productos y Booking</strong></th>
       <th>Datos de Entrada</th>
       <th>Salida</th>
-
     </tr>
   <tr>
       <td>Nombre del Producto</td>
@@ -755,7 +752,6 @@
       <td>Delete</td>
       <td>Delete</td>
    </tr>
-
   </table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/13">task-013</a></h2>
@@ -768,7 +764,6 @@
       <th><strong>Booking</strong></th>
       <th>Datos de Entrada</th>
       <th>Salida</th>
-
     </tr>
   <tr>
       <td>Producto</td>
@@ -790,7 +785,6 @@
       <td>-</td>
       <td>{Delete, Delete, Delete}</td>
     </tr>
-
   </table>
             <li><h3>Casos Negativos</h3></li>
                 <p>Accedo a mi listado de reservas y no muestra nada porque no he hecho reservas.</p>
@@ -799,7 +793,6 @@
       <th><strong>Booking</strong></th>
       <th>Datos de Entrada</th>
       <th>Salida</th>
-
     </tr>
   <tr>
       <td>Producto</td>
@@ -821,7 +814,6 @@
       <td>-</td>
       <td>-</td>
     </tr>
-
   </table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/14">task-014</a></h2>
@@ -834,7 +826,6 @@
       <th><strong>Booking</strong></th>
       <th>Datos de Entrada</th>
       <th>Salida</th>
-
     </tr>
   <tr>
       <td>Producto</td>
@@ -856,7 +847,6 @@
       <td>Delete</td>
       <td>-</td>
     </tr>
-
   </table>
             <li><h3>Casos Negativos</h3></li>
                 <p>No me deja eliminar una reserva porque no estoy logueado.</<p>
@@ -865,7 +855,6 @@
       <th><strong>Booking</strong></th>
       <th>Datos de Entrada</th>
       <th>Salida</th>
-
     </tr>
   <tr>
       <td>Producto</td>
@@ -887,7 +876,6 @@
       <td>-</td>
       <td>-</td>
     </tr>
-
   </table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/15">task-015</a></h2>
@@ -922,9 +910,7 @@
       <td>Delete</td>
       <td>Delete</td>
     </tr>
-
   </table>
-
             <li><h3>Casos Negativos</h3></li>
                 <p>No se realiza la actualización porque se incrementa el número de productos reservados y no hay existencias.</p>
 <table>
@@ -932,7 +918,6 @@
       <th><strong>Booking</strong></th>
       <th>Datos de Entrada</th>
       <th>Salida</th>
-
     </tr>
   <tr>
       <td>Producto</td>
@@ -954,7 +939,6 @@
       <td>Delete</td>
       <td>Delete</td>
     </tr>
-
   </table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/16">task-016</a></h2>
