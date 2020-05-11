@@ -76,13 +76,13 @@
   </tr>
 <tr>
     <td>Nombre de la mascota</td>
-    <td>pruebaFem</td>
+    <td>-</td>
     <td>-</td>
   </tr>
 <tr>
     <td>Descripción de la oferta</td>
     <td>New Offer Success</td>
-    <td>-</td>
+    <td>Offert cant create whithout pet</td>
   </tr>
 </table>
 </ul>
