@@ -68,7 +68,8 @@ Realizadas
 <li><strong>Pruebas de integración implementadas</strong></li>
 Realizadas
 <li><strong>85% de las pruebas de interfaz de usuario implementadas</strong></li>
-Se ha realizado el 88'88% (8/9). </br></br>
+Se ha realizado el 88'88% (8/9). </br>
+<br>
 En general la comunicación del grupo ha sido excelente y ha habido mucho apoyo a los demás compañeros. Creemos que esto ha sido fundamental para completar a tiempo este Sprint. </br>
 
 
