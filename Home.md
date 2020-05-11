@@ -687,35 +687,35 @@
       <td>Nombre del Producto</td>
       <td>Champu para perros</td>
       <td>Champu para perros</td>
-    </tr>
+  </tr>
 <tr>
       <td>Descripción del producto</td>
       <td>Champú para perros esencia de aloe</td>
       <td>Champú para perros esencia de aloe</td>
-    </tr>
+</tr>
   
   <tr>
       <td>Precio</td>
       <td>9.6</td>
       <td>9.6</td>
-    </tr>
+  </tr>
   <tr>
       <td>Stock</td>
       <td>30</td>
       <td>0</td>
-    </tr>
+  </tr>
   <tr>
       <td>Actions</td>
       <td>Book</td>
       <td>Sold Out</td>
-    </tr>
+  </tr>
  <tr>
       <td>Actions</td>
       <td>-</td>
       <td>Delete</td>
-   </tr>
+ </tr>
 
-  </table>
+</table>
             <li><h3>Casos Negativos</h3></li>
                 <p>El stock es mayor que cero, por lo que se puede reservar.</p>
 <table>
