@@ -665,32 +665,33 @@
                 <p>Un usuario no puede eliminar la petición ya que no es administrador.</<p>
 <table>
 <h1 align="center">Sprint 1</h1>
-1.	Introducción
-Petinder es una aplicación enfocada al apareamiento de mascotas, en la que los usuarios interesados en que sus mascotas tengan camadas puedan ponerse en contacto a través de un sistema de ofertas de apareamiento y citas. Además, esta plataforma tiene también un sistema de compra/reserva de productos para mascotas, con opción a compra digital.
-2.	Implementación de entidades
-1)	MatingOffer
-Una matingOffer (u oferta de apareamiento) es la entidad encargada de mostrar el interés que tiene un usuario para que una mascota suya se aparee. En este sprint podremos ver, añadir y listar matingOffers.
-2)	Cita
-Dentro de una MatingOffer podemos crear citas, en las que especificamos la mascota con la que queremos enlazar a la que se encuentra en la MatingOffer, el lugar y la fecha. En este sprint consideramos la posibilidad de crear, listar y ver una cita.
-3)	Product
+<h2>1.	Introducción</h2>
+Petinder es una aplicación enfocada al apareamiento de mascotas, en la que los usuarios interesados en que sus mascotas tengan camadas puedan ponerse en contacto a través de un sistema de ofertas de apareamiento y citas. Además, esta plataforma tiene también un sistema de compra/reserva de productos para mascotas, con opción a compra digital.</br>
+<h2>2.	Implementación de entidades</h2>
+1)	MatingOffer </br>
+Una matingOffer (u oferta de apareamiento) es la entidad encargada de mostrar el interés que tiene un usuario para que una mascota suya se aparee. En este sprint podremos ver, añadir y listar matingOffers.</br>
+2)	Cita </br>
+Dentro de una MatingOffer podemos crear citas, en las que especificamos la mascota con la que queremos enlazar a la que se encuentra en la MatingOffer, el lugar y la fecha. En este sprint consideramos la posibilidad de crear, listar y ver una cita.</br>
+3)	Product </br>
 Una entidad Product, que permita ver el nombre, una breve descripción, el precio, el stock disponible y una foto. En este sprint podremos listar, eliminar, ver y crear productos (la creación y la eliminación se le reserva al administrador).
-4)	Booking
-Una entidad Booking, que permita realizar la reserva de un producto. Se pueden reservar una o varias unidades. En este sprint, consideramos las opciones de listar las reservas, reservar un producto (una o varias unidades) y eliminar una reserva.
-5)	Factura
-Una entidad Factura, en la que guardamos los datos del producto reservado, la cantidad y el precio.
-3.	Nivel de Aspiración del Grupo
-El grupo aspiraba al nivel 8, en el que se ha logrado realizar la implementación de 13 tareas del Backlog de 23 (56%), se ha llevado a cabo la integración de travis pero debido a la situación actual de confinamiento, la dificultad añadida de integrarse con la pareja y el no poder solicitar tutorías de manera más sencilla, no hemos podido completar los tests de todos los métodos.  
+4)	Booking </br>
+Una entidad Booking, que permita realizar la reserva de un producto. Se pueden reservar una o varias unidades. En este sprint, consideramos las opciones de listar las reservas, reservar un producto (una o varias unidades) y eliminar una reserva. </br>
+5)	Factura </br>
+Una entidad Factura, en la que guardamos los datos del producto reservado, la cantidad y el precio. </br>
+3.	Nivel de Aspiración del Grupo </br>
+El grupo aspiraba al nivel 8, en el que se ha logrado realizar la implementación de 13 tareas del Backlog de 23 (56%), se ha llevado a cabo la integración de travis pero debido a la situación actual de confinamiento, la dificultad añadida de integrarse con la pareja y el no poder solicitar tutorías de manera más sencilla, no hemos podido completar los tests de todos los métodos.   </br>
 
-4.	División del Trabajo e Implementación
+4.	División del Trabajo e Implementación </br>
 El trabajo fue realizado por los cuatro miembros integrantes realizando la siguiente división de tareas:
 Luis Pardo López y José María Fernández Zambrano	Gonzalo Fernández de la Torre y Félix Jiménez González
 Realizarán las tareas para las entidades cita y matingOffer (incluyen los requisitos 1-12). Luis se encargará de las matingOffers y José María de las Citas.	Realizarán las tareas para las entidades product y booking (requisitos 13-23), encargándose Félix de los productos y Gonzalo de la implementación de las reservas.
 
-A continuación, se hará una justificación de la realización de las tareas del sprint:
--Requisito 1: Como usuario de PeTinder, quiero poder crear una oferta de apareamiento para que otros usuarios puedan concertar una cita conmigo.
-Este requisito ha sido logrado al implementar un servicio y una vista de creación de ofertas de apareamiento que junto al controlador y repositorio permiten crear nuevas ofertas que se muestran gracias al segundo requisito.
--Requisito 2: Como usuario de PeTinder, quiero una lista de resultados cuando acceda a la parte de ofertas de apareamiento, para ver los animales disponibles.
-Este requisito ha sido logrado creando una vista de listado de ofertas de apareamiento, a la que se envían las nuevas ofertas creadas por los usuarios. En este listado se pueden observar todas las ofertas de apareamiento que han sido creadas y no borradas. 
+A continuación, se hará una justificación de la realización de las tareas del sprint:</br>
+-Requisito 1: Como usuario de PeTinder, quiero poder crear una oferta de apareamiento para que otros usuarios puedan concertar una cita conmigo.</br>
+Este requisito ha sido logrado al implementar un servicio y una vista de creación de ofertas de apareamiento que junto al controlador y repositorio permiten crear nuevas ofertas que se muestran gracias al segundo requisito. </br>
+
+-Requisito 2: Como usuario de PeTinder, quiero una lista de resultados cuando acceda a la parte de ofertas de apareamiento, para ver los animales disponibles. </br>
+Este requisito ha sido logrado creando una vista de listado de ofertas de apareamiento, a la que se envían las nuevas ofertas creadas por los usuarios. En este listado se pueden observar todas las ofertas de apareamiento que han sido creadas y no borradas.  </br> 
 -Requisito 4: Como usuario de PeTinder, quiero ver la información completa relevante del animal que elija para determinar si es un buen candidato para mi mascota.
 Este requisito se refiere al método “show” de la oferta de apareamiento. Ha sido logrado mediante la implementación de una vista específica que permite al usuario visualizar la información completa de una oferta para determinar si el animal en cuestión es una buena pareja para el cruce; además, esta vista cuenta con un botón de concertar cita, implementado gracias al siguiente requisito.
 -Requisito 5: Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas.
