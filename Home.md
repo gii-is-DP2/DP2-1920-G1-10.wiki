@@ -668,7 +668,7 @@
 <h2>1.	Introducción</h2>
 Petinder es una aplicación enfocada al apareamiento de mascotas, en la que los usuarios interesados en que sus mascotas tengan camadas puedan ponerse en contacto a través de un sistema de ofertas de apareamiento y citas. Además, esta plataforma tiene también un sistema de compra/reserva de productos para mascotas, con opción a compra digital.</br>
 <h2>2.	Implementación de entidades</h2>
-<li>1)	MatingOffer <li>
+<li>1)	MatingOffer </li>
 <p>Una matingOffer (u oferta de apareamiento) es la entidad encargada de mostrar el interés que tiene un usuario para que una mascota suya se aparee. En este sprint podremos ver, añadir y listar matingOffers.</p>
 <li>2)	Cita </l1>
 <p>Dentro de una MatingOffer podemos crear citas, en las que especificamos la mascota con la que queremos enlazar a la que se encuentra en la MatingOffer, el lugar y la fecha. En este sprint consideramos la posibilidad de crear, listar y ver una cita.</p>
@@ -699,33 +699,33 @@ Luis Pardo López y José María Fernández Zambrano : Realizarán las tareas pa
 	<p>Este requisito ha sido logrado añadiendo un campo llamado “status” a la entidad “cita”, el cual indica que, por el momento, la cita está pendiente de confirmación. En un sprint futuro sprint, el estado podrá cambiar. </p>
 <li>-Requisito 13: Como usuario de PeTinder, quiero una lista de resultados cuando acceda a la parte de Tienda, para ver los productos disponibles.</li>
 	<p>Este requisito ha sido logrado de la misma forma que el requisito 2, implementando una vista con un listado de todos los productos creados en la tienda.</p>
--Requisito 14: Como usuario de PeTinder, quiero un botón de reservar producto para, en caso de que haya en stock, se me reserve una (o varias) unidad(es).
-	Este requisito ha sido logrado añadiendo un botón de reserva a la vista del listado de productos. Este botón envía al usuario a un formulario que se ha podido implementar gracias al siguiente requisito.
--Requisito 15: Como usuario de PeTinder, quiero poder elegir la cantidad de productos que quiero reservar para poder elegir más de uno en caso necesario.
-	Este requisito ha sido logrado implementando una vista en la cual el usuario puede elegir la cantidad de unidades del producto que ha elegido reservar.
--Requisito 16: Como usuario de PeTinder, quiero ver un listado de las reservas que he hecho.
-	Este requisito ha sido logrado 
--Requisito 17: Como usuario de PeTinder, quiero poder eliminar una reserva.
-	Este requisito ha sido logrado
--Requisito 21: Como usuario de PeTinder, quiero poder acceder a una vista detallada de las características de un producto en concreto.
-	Este requisito ha sido logrado
--Requisito 22: Como administrador de PetClinic, quiero un sistema que me permita crear productos.
-	Este requisito ha sido logrado
--Requisito 23: Como administrador de PetClinic, quiero un sistema que me permita eliminar productos.
-	Este requisito ha sido logrado
-5.	Retrospectiva del equipo
-El equipo ha trabajado bien, participando activamente en todos los aspectos con vistas a la elaboración del sistema, llevando la implementación del mismo a su totalidad.
+<li>-Requisito 14: Como usuario de PeTinder, quiero un botón de reservar producto para, en caso de que haya en stock, se me reserve una (o varias) unidad(es).</li>
+	<p>Este requisito ha sido logrado añadiendo un botón de reserva a la vista del listado de productos. Este botón envía al usuario a un formulario que se ha podido implementar gracias al siguiente requisito.</p>
+<li>-Requisito 15: Como usuario de PeTinder, quiero poder elegir la cantidad de productos que quiero reservar para poder elegir más de uno en caso necesario.</li>
+	<p>Este requisito ha sido logrado implementando una vista en la cual el usuario puede elegir la cantidad de unidades del producto que ha elegido reservar.</p>
+<li>-Requisito 16: Como usuario de PeTinder, quiero ver un listado de las reservas que he hecho.</li>
+	<p>Este requisito ha sido logrado </p>
+<li>-Requisito 17: Como usuario de PeTinder, quiero poder eliminar una reserva.</li>
+	<p>Este requisito ha sido logrado</p>
+<li>-Requisito 21: Como usuario de PeTinder, quiero poder acceder a una vista detallada de las características de un producto en concreto.</li>
+	<p>Este requisito ha sido logrado</p>
+<li>-Requisito 22: Como administrador de PetClinic, quiero un sistema que me permita crear productos.</li>
+	<p>Este requisito ha sido logrado</p>
+<li>-Requisito 23: Como administrador de PetClinic, quiero un sistema que me permita eliminar productos.</li>
+	<p>Este requisito ha sido logrado</p>
+<h2>5.	Retrospectiva del equipo </h2>
+<p>El equipo ha trabajado bien, participando activamente en todos los aspectos con vistas a la elaboración del sistema, llevando la implementación del mismo a su totalidad.
 Sin embargo, todos sentimos que nos hemos visto perjudicados por la situación del confinamiento en la que, sumándole el trabajo del resto de asignaturas, no hemos podido llevar los tests con completitud. Salieron dudas de última hora por las que fallaban los tests de matingOffer o cita, ya que al ser dos entidades muy relacionadas si una fallaba, la otra iba a fallar de igual manera.
 Por el resto, existe un buen ambiente de trabajo y no ha habido problema entre las parejas ni a la hora de integrar cada uno su parte, ni a la hora de trabajar en equipo. 
 Otro punto a destacar es que siempre ha habido mucha cooperatividad; si algún miembro tenía dudas, se ponía en común y siempre había alguien para echar una mano.
 En la siguiente tabla se refleja el esfuerzo estimado de cada miembro del equipo (en horas):
-Miembro	Horas
+Miembro	Horas</p>
 Luis Pardo López	25
 Gonzalo Fernández de la Torre	30
 José María Fernández Zambrano	30
 Félix Jiménez González	30
 
-Esto es una estimación, ya que no sabíamos que teníamos que contabilizar las horas, es algo que se tendrá en cuenta para el próximo sprint.
+<p>Esto es una estimación, ya que no sabíamos que teníamos que contabilizar las horas, es algo que se tendrá en cuenta para el próximo sprint.</p>
 
 <h1 align="center">Sprint 2</h1>
 <h1 align="center">Sprint 3</h1>
