@@ -18,7 +18,9 @@ Petinder es una aplicación enfocada al apareamiento de mascotas, en la que los 
 
 <h2> 4.	División del Trabajo e Implementación </h2>
 <p>El trabajo fue realizado por los cuatro miembros integrantes realizando la siguiente división de tareas:<br>
-<br>Luis Pardo López y José María Fernández Zambrano: <li>Realizarán las tareas para las entidades cita y matingOffer (incluyen los requisitos 1-12).</li> <li>Luis se encargará de las matingOffers y José María de las Citas.</li><br>Gonzalo Fernández de la Torre y Félix Jiménez González: <li>Realizarán las tareas para las entidades product y booking (requisitos 13-23)</li>.<br> Félix se encargará de producto y Gonzalo de la implementación de las reservas.</p>
+<br>Luis Pardo López y José María Fernández Zambrano: <li>Realizarán las tareas para las entidades cita y matingOffer (incluyen los requisitos 1-12).</li> <li>Luis se encargará de las matingOffers y José María de las Citas.</li><br>Gonzalo Fernández de la Torre y Félix Jiménez González: <li>Realizarán las tareas para las entidades product y booking (requisitos 13-23).</li><br> <li>Félix se encargará de producto y Gonzalo de la implementación de las reservas.</li></p><br>
+
+<h2>5. Requisitos</h2>
 
 <p>A continuación, se hará una justificación de la realización de las tareas del sprint:</p>
 <li>-Requisito 1: Como usuario de PeTinder, quiero poder crear una oferta de apareamiento para que otros usuarios puedan concertar una cita conmigo.</li>
