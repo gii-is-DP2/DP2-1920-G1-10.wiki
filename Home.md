@@ -315,7 +315,7 @@
   </tr>
 
 </table>
-            <li><h3>Casos Negativos</h3></li>
+           <h3> <li>Casos Negativos</h3></li>
                 <p>Elijo la opción de concertar cita y no me deja porque intento concertar una cita con una mascota propia.</<p>
 <table>
   <tr>
