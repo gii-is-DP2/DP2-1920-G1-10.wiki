@@ -640,13 +640,13 @@
 
 </table>  
             <li><h3>Casos Negativos</h3></li>
-                <p>He solicitado un producto pero no me deja adquirirlo porque he excedido las existencias.</p>
+            
+ <p>He solicitado un producto pero no me deja adquirirlo porque he excedido las existencias.</p>
  <table>
     <tr>
       <th><strong>Booking</strong></th>
       <th>Datos de Entrada</th>
       <th>Salida</th>
-
     </tr>
   <tr>
       <td>Producto</td>
@@ -657,17 +657,17 @@
       <td>Numero de productos</td>
       <td>-</td>
       <td>-</td>
-    </tr>
+  </tr>
   <tr>
       <td>Fecha</td>
       <td>-</td>
       <td>-</td>
-    </tr>
+  </tr>
   <tr>
       <td>Actions</td>
       <td>-</td>
       <td>-</td>
-    </tr>
+  </tr>
 
   </table>
         </ul>
