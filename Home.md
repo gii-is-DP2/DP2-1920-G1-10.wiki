@@ -310,8 +310,8 @@
   </tr>
 <tr>
     <td>sSegunda mascota</td>
-    <td>New cita Success</td>
-    <td>New cita Success</td>
+    <td>leo</td>
+    <td>leo</td>
   </tr>
 </table>
             <li><h3>Casos Negativos</h3></li>
@@ -325,7 +325,7 @@
 <tr>
     <td>Nombre de la mascota</td>
     <td>pruebaFem</td>
-    <td>pruebaFem</td>
+    <td>-</td>
   </tr>
 <tr>
     <td>sSegunda mascota</td>
