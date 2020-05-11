@@ -681,7 +681,6 @@
       <th><strong>Productos y Booking</strong></th>
       <th>Datos de Entrada</th>
       <th>Salida</th>
-
     </tr>
   <tr>
       <td>Nombre del Producto</td>
