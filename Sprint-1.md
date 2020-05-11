@@ -3,17 +3,17 @@
 <h2>1.	Introducción</h2>
 Petinder es una aplicación enfocada al apareamiento de mascotas, en la que los usuarios interesados en que sus mascotas tengan camadas puedan ponerse en contacto a través de un sistema de ofertas de apareamiento y citas. Además, esta plataforma tiene también un sistema de compra/reserva de productos para mascotas, con opción a compra digital.</br>
 <h2>2.	Implementación de entidades</h2>
-<li>1)	MatingOffer </li>
+<li>1)	<strong>MatingOffer</strong> </li>
 <p>Una matingOffer (u oferta de apareamiento) es la entidad encargada de mostrar el interés que tiene un usuario para que una mascota suya se aparee. En este sprint podremos ver, añadir y listar matingOffers.</p>
-<li>2)	Cita </l1>
+<li>2)	<strong>Cita</strong> </l1>
 <p>Dentro de una MatingOffer podemos crear citas, en las que especificamos la mascota con la que queremos enlazar a la que se encuentra en la MatingOffer, el lugar y la fecha. En este sprint consideramos la posibilidad de crear, listar y ver una cita.</p>
-<li>3)	Product </li>
+<li>3)	<strong>Product</strong> </li>
 <p>Una entidad Product, que permita ver el nombre, una breve descripción, el precio, el stock disponible y una foto. En este sprint podremos listar, eliminar, ver y crear productos (la creación y la eliminación se le reserva al administrador). <p>
-<li>4)	Booking </li>
+<li>4)	<strong>Booking</strong> </li>
 <p>Una entidad Booking, que permita realizar la reserva de un producto. Se pueden reservar una o varias unidades. En este sprint, consideramos las opciones de listar las reservas, reservar un producto (una o varias unidades) y eliminar una reserva. </p>
-<li> 5)	Factura </li>
+<li> 5)	<strong>Factura</strong> </li>
 <p>Una entidad Factura, en la que guardamos los datos del producto reservado, la cantidad y el precio. </p>
-<li> 3.	Nivel de Aspiración del Grupo </li>
+<h2> 3.	Nivel de Aspiración del Grupo </h2>
 <p>El grupo aspiraba al nivel 8, en el que se ha logrado realizar la implementación de 13 tareas del Backlog de 23 (56%), se ha llevado a cabo la integración de travis pero debido a la situación actual de confinamiento, la dificultad añadida de integrarse con la pareja y el no poder solicitar tutorías de manera más sencilla, no hemos podido completar los tests de todos los métodos.   </p>
 
 <h2> 4.	División del Trabajo e Implementación </h2>
