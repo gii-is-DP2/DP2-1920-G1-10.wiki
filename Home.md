@@ -610,7 +610,7 @@
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Reservo un producto y luego procedo a su adquisición.</<p>
-                             <table>
+<table>
   <tr>
     <th><strong>Booking</strong></th>
     <th>Datos de Entrada</th>
@@ -955,7 +955,7 @@
       <td>Delete</td>
       <td>Delete</td>
     </tr>
-
+</tr>
   </table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/16">task-016</a></h2>
