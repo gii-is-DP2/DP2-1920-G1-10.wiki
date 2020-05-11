@@ -1,11 +1,11 @@
 
-<h1 align="center">Sprint 1</h1>
+<h1 align="center">Sprint 2</h1>
 <h2>1.	Introducción</h2>
 Petinder es una aplicación enfocada al apareamiento de mascotas, en la que los usuarios interesados en que sus mascotas tengan camadas puedan ponerse en contacto a través de un sistema de ofertas de apareamiento y citas. Además, esta plataforma tiene también un sistema de compra/reserva de productos para mascotas, con opción a compra digital.</br>
 <h2>2.	Implementación de entidades</h2>
 <li><strong>1)	MatingOffer</strong> </li>
 <p>Una matingOffer (u oferta de apareamiento) es la entidad encargada de mostrar el interés que tiene un usuario para que una mascota suya se aparee. En este sprint podremos ver, añadir y listar matingOffers.</p>
-<li><strong>2)	Cita</strong> </l1>
+<li><strong>2)	Cita</strong> </li>
 <p>Dentro de una MatingOffer podemos crear citas, en las que especificamos la mascota con la que queremos enlazar a la que se encuentra en la MatingOffer, el lugar y la fecha. En este sprint consideramos la posibilidad de crear, listar y ver una cita.</p>
 <li><strong>3)	Product</strong> </li>
 <p>Una entidad Product, que permita ver el nombre, una breve descripción, el precio, el stock disponible y una foto. En este sprint podremos listar, eliminar, ver y crear productos (la creación y la eliminación se le reserva al administrador). <p>
@@ -18,7 +18,7 @@ Petinder es una aplicación enfocada al apareamiento de mascotas, en la que los 
 
 <h2> 4.	División del Trabajo e Implementación </h2>
 <p>El trabajo fue realizado por los cuatro miembros integrantes realizando la siguiente división de tareas:
-Luis Pardo López y José María Fernández Zambrano : Realizarán las tareas para las entidades cita y matingOffer (incluyen los requisitos 1-12). Luis se encargará de las matingOffers y José María de las Citas.	Gonzalo Fernández de la Torre y Félix Jiménez González Realizarán las tareas para las entidades product y booking (requisitos 13-23), encargándose Félix de los productos y Gonzalo de la implementación de las reservas.</p>
+<ul>Luis Pardo López y José María Fernández Zambrano: <li>Realizarán las tareas para las entidades cita y matingOffer (incluyen los requisitos 1-12). </li><li>Luis se encargará de las matingOffers y José María de las Citas.<li></ul>	Gonzalo Fernández de la Torre y Félix Jiménez González Realizarán las tareas para las entidades product y booking (requisitos 13-23), encargándose Félix de los productos y Gonzalo de la implementación de las reservas.</p>
 
 <p>A continuación, se hará una justificación de la realización de las tareas del sprint:</p>
 <li>-Requisito 1: Como usuario de PeTinder, quiero poder crear una oferta de apareamiento para que otros usuarios puedan concertar una cita conmigo.</li>
