@@ -1,4 +1,4 @@
-
+*Obsoleto
 <h1 align="center">Sprint 2</h1>
 <h2>1.	Introducción</h2>
 Petinder es una aplicación enfocada al apareamiento de mascotas, en la que los usuarios interesados en que sus mascotas tengan camadas puedan ponerse en contacto a través de un sistema de ofertas de apareamiento y citas. Además, esta plataforma tiene también un sistema de compra/reserva de productos para mascotas, con opción a compra digital.</br>
