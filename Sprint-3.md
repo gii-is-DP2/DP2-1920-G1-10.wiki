@@ -5,6 +5,7 @@ Este Sprint corresponde con las pruebas de Integración y las pruebas E2E de la 
 <h2>Nivel de Aspiración del Grupo </h2>
 El grupo aspira a una aplicación de nivel 2, con 5 entidades (la quinta será desarrollada en el último sprint) y 20 historias de usuario, de las cuales 12 engloban a dos entidades (reserva/producto y matingOffer/pet) y al menos una engloba a tres entidades (cita/matingOffer/pet).
 <h2>Justificación</h2>
+<strong><ul><li>Nivel hasta 6 puntos. Debe incluir:<li></ul><li>Al menos un escenario positivo y un escenario negativo definidos por cada historia de usuario</li>
 <h2>Retrospectiva del equipo </h2>
 <table>
   <tr>
