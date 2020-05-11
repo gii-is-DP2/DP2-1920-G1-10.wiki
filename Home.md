@@ -39,8 +39,8 @@
         <p>Esta entidad se encargará de concertar los encuentros entre las mascotas, especificando datos como la fecha o el lugar entre otros.</p>
     <li>Booking</li>
         <p>La entidad de reservas es responsable de realizar la reserva del/de los objetos pertinentes a reservar por un cliente.</p>
-    <li>Factura</li>
-        <p style:"margin-top:5%">La función principal de la factura es la entrega de un recibo de una reserva.</p>
+    <li>Comentarios</li>
+        <p style:"margin-top:5%">La función principal de peticiones/comentarios es que el usuario tenga la posibilidad de realizar peticiones al administrador.</p>
 </ul>
 <h1 align="center">4. Historias de Usuario</h1>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/1">task-001</a></h2>
