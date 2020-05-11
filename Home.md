@@ -996,13 +996,13 @@
   </tr>
 </table>
             <li><h3>Casos Negativos</h3></li>
-                <p>No puedo acceder ya que no estoy logueado</<p>
+                <p>No puedo acceder ya que no estoy logueado</p>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/17">task-017</a></h2>
         <p><strong>Como</strong> administrador de PetClinic, <strong>quiero</strong> una funcionalidad que me permita crear productos <strong>para</strong> dar a conocer el stock al público.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Creo un producto exitosamente.</<p>
+                <p>Creo un producto exitosamente.</p>
 <table>
   <tr>
     <th><strong>Producto</strong></th>
@@ -1036,7 +1036,7 @@
   </tr>
 </table>
             <li><h3>Casos Negativos</h3></li>
-                <p>No puedo crear un producto porque no soy administrador.</<p>
+                <p>No puedo crear un producto porque no soy administrador.</p>
 <table>
   <tr>
     <th><strong>Producto</strong></th>
@@ -1074,7 +1074,7 @@
         <p><strong>Como</strong> administrador de PetClinic, <strong>quiero</strong> una funcionalidad que me permita eliminar productos <strong>para</strong> deshacerme de ellos si fuese necesario.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Elimino un producto exitosamente.</<p>
+                <p>Elimino un producto exitosamente.</p>
 <table>
   <tr>
     <th><strong>Producto y Booking</strong></th>
@@ -1113,7 +1113,7 @@
   </tr>
 </table>
             <li><h3>Casos Negativos</h3></li>
-                <p>No puedo eliminar un producto porque no soy administrador.</<p>
+                <p>No puedo eliminar un producto porque no soy administrador.</p>
         </ul>
 <table>
   <tr>
@@ -1156,7 +1156,7 @@
         <p><strong>Como</strong> usuario de PetClinic, <strong>quiero</strong> una funcionalidad que me permita crear comentarios <strong>para</strong> poder contactar con el administrador de la tienda para obtener información.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Se crea satisfactoriamente.</<p>
+                <p>Se crea satisfactoriamente.</p>
             <li><h3>Casos Negativos</h3></li>
                 <p>No se crea satisfactoriamente debido a que sobrepasa el límite</<p>
         </ul>
@@ -1164,7 +1164,7 @@
         <p><strong>Como</strong> administrador de PetClinic, <strong>quiero</strong> una funcionalidad que me permita eliminar comentarios <strong>para</strong> poder eliminar aquellas peticiones ya atendidas.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Se elimina la petición satisfactoriamente.</<p>
+                <p>Se elimina la petición satisfactoriamente.</p>
             <li><h3>Casos Negativos</h3></li>
                 <p>Un usuario no puede eliminar la petición ya que no es administrador.</<p>
        </ul>
