@@ -1,10 +1,9 @@
 <h1 align="center">Sprint 2</h1>
-<h2>1.	Introducción</h2>
-</br>
-<h2> .	Nivel de Aspiración del Grupo </h2>
-<h2> .	División del Trabajo e Implementación </h2>
-<h2>. Justificación</h2>
-<h2>6. Retrospectiva del equipo </h2>
+<h2>Introducción</h2>
+<h2>Nivel de Aspiración del Grupo </h2>
+<h2>División del Trabajo e Implementación </h2>
+<h2>Justificación</h2>
+<h2>Retrospectiva del equipo </h2>
 <table>
   <tr>
     <th>Apellidos</th>
