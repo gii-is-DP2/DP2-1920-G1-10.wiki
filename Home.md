@@ -720,10 +720,34 @@ Por el resto, existe un buen ambiente de trabajo y no ha habido problema entre l
 Otro punto a destacar es que siempre ha habido mucha cooperatividad; si algún miembro tenía dudas, se ponía en común y siempre había alguien para echar una mano.
 En la siguiente tabla se refleja el esfuerzo estimado de cada miembro del equipo (en horas):
 Miembro	Horas</p>
-Luis Pardo López	25
-Gonzalo Fernández de la Torre	30
-José María Fernández Zambrano	30
-Félix Jiménez González	30
+<table>
+  <tr>
+    <th>Apellidos</th>
+    <th>Nombre</th>
+    <th>Horas</th>
+  </tr>
+  <tr>
+    <td>Fernández Zambrano</td>
+    <td>José María</td>
+    <td>30</td>
+  </tr>
+<tr>
+    <td>Pardo López</td>
+    <td>Luis</td>
+    <td>25</td>
+  </tr>
+<tr>
+    <td>Fernández de la Torre</td>
+    <td>Gonzalo</td>
+    <td>30</td>
+</tr>
+<tr>
+    <td>Jiménez González</td>
+    <td>Félix</td>
+    <td>30</td>
+</tr>
+</table>
+
 
 <p>Esto es una estimación, ya que no sabíamos que teníamos que contabilizar las horas, es algo que se tendrá en cuenta para el próximo sprint.</p>
 
