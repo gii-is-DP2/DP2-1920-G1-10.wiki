@@ -20,35 +20,35 @@ Petinder es una aplicación enfocada al apareamiento de mascotas, en la que los 
 <p>El trabajo fue realizado por los cuatro miembros integrantes realizando la siguiente división de tareas:<br>
 <br>Luis Pardo López y José María Fernández Zambrano: <li>Realizarán las tareas para las entidades cita y matingOffer (incluyen los requisitos 1-12).</li> <li>Luis se encargará de las matingOffers y José María de las Citas.</li><br>Gonzalo Fernández de la Torre y Félix Jiménez González: <li>Realizarán las tareas para las entidades product y booking (requisitos 13-23).</li><li>Félix se encargará de producto y Gonzalo de la implementación de las reservas.</li></p><br>
 
-<h2>5. Requisitos</h2>
+<h2>5. Justificación</h2>
 
 <p>A continuación, se hará una justificación de la realización de las tareas del sprint:</p>
-<li>-Requisito 1: Como usuario de PeTinder, quiero poder crear una oferta de apareamiento para que otros usuarios puedan concertar una cita conmigo.</li>
+<li>Requisito 1: Como usuario de PeTinder, quiero poder crear una oferta de apareamiento para que otros usuarios puedan concertar una cita conmigo.</li>
 <p>Este requisito ha sido logrado al implementar un servicio y una vista de creación de ofertas de apareamiento que junto al controlador y repositorio permiten crear nuevas ofertas que se muestran gracias al segundo requisito. </p>
 
-<li>-Requisito 2: Como usuario de PeTinder, quiero una lista de resultados cuando acceda a la parte de ofertas de apareamiento, para ver los animales disponibles. </li>
+<li>Requisito 2: Como usuario de PeTinder, quiero una lista de resultados cuando acceda a la parte de ofertas de apareamiento, para ver los animales disponibles. </li>
 <p>Este requisito ha sido logrado creando una vista de listado de ofertas de apareamiento, a la que se envían las nuevas ofertas creadas por los usuarios. En este listado se pueden observar todas las ofertas de apareamiento que han sido creadas y no borradas.  </p> 
-<li>-Requisito 4: Como usuario de PeTinder, quiero ver la información completa relevante del animal que elija para determinar si es un buen candidato para mi mascota.</li>
+<li>Requisito 4: Como usuario de PeTinder, quiero ver la información completa relevante del animal que elija para determinar si es un buen candidato para mi mascota.</li>
 <p>Este requisito se refiere al método “show” de la oferta de apareamiento. Ha sido logrado mediante la implementación de una vista específica que permite al usuario visualizar la información completa de una oferta para determinar si el animal en cuestión es una buena pareja para el cruce; además, esta vista cuenta con un botón de concertar cita, implementado gracias al siguiente requisito.</p>
-<li>-Requisito 5: Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas.</li>
+<li>Requisito 5: Como usuario de PeTinder, quiero un botón de concertar cita para poder notificar al dueño del animal en cuestión de que me interesa cruzar a nuestras mascotas.</li>
 	<p>Este requisito ha sido logrado mediante la inclusión de un botón en la vista de oferta de apareamiento, el cual permite crear una cita entre 2 mascotas con el fin de cruzarlas. La vista de creación de cita incluye un campo para elegir el lugar, otro para elegir la fecha y un tercero para elegir qué mascota sería la que el usuario deseara cruzar con la de la oferta. </p>
-<li>-Requisito 11: Como usuario de PeTinder, quiero que se vea reflejado el estado de una cita.</li>
+<li>Requisito 11: Como usuario de PeTinder, quiero que se vea reflejado el estado de una cita.</li>
 	<p>Este requisito ha sido logrado añadiendo un campo llamado “status” a la entidad “cita”, el cual indica que, por el momento, la cita está pendiente de confirmación. En un sprint futuro sprint, el estado podrá cambiar. </p>
-<li>-Requisito 13: Como usuario de PeTinder, quiero una lista de resultados cuando acceda a la parte de Tienda, para ver los productos disponibles.</li>
+<li>Requisito 13: Como usuario de PeTinder, quiero una lista de resultados cuando acceda a la parte de Tienda, para ver los productos disponibles.</li>
 	<p>Este requisito ha sido logrado de la misma forma que el requisito 2, implementando una vista con un listado de todos los productos creados en la tienda.</p>
-<li>-Requisito 14: Como usuario de PeTinder, quiero un botón de reservar producto para, en caso de que haya en stock, se me reserve una (o varias) unidad(es).</li>
+<li>Requisito 14: Como usuario de PeTinder, quiero un botón de reservar producto para, en caso de que haya en stock, se me reserve una (o varias) unidad(es).</li>
 	<p>Este requisito ha sido logrado añadiendo un botón de reserva a la vista del listado de productos. Este botón envía al usuario a un formulario que se ha podido implementar gracias al siguiente requisito.</p>
-<li>-Requisito 15: Como usuario de PeTinder, quiero poder elegir la cantidad de productos que quiero reservar para poder elegir más de uno en caso necesario.</li>
+<li>Requisito 15: Como usuario de PeTinder, quiero poder elegir la cantidad de productos que quiero reservar para poder elegir más de uno en caso necesario.</li>
 	<p>Este requisito ha sido logrado implementando una vista en la cual el usuario puede elegir la cantidad de unidades del producto que ha elegido reservar.</p>
-<li>-Requisito 16: Como usuario de PeTinder, quiero ver un listado de las reservas que he hecho.</li>
+<li>Requisito 16: Como usuario de PeTinder, quiero ver un listado de las reservas que he hecho.</li>
 	<p>Este requisito ha sido logrado </p>
-<li>-Requisito 17: Como usuario de PeTinder, quiero poder eliminar una reserva.</li>
+<li>Requisito 17: Como usuario de PeTinder, quiero poder eliminar una reserva.</li>
 	<p>Este requisito ha sido logrado</p>
-<li>-Requisito 21: Como usuario de PeTinder, quiero poder acceder a una vista detallada de las características de un producto en concreto.</li>
+<li>Requisito 21: Como usuario de PeTinder, quiero poder acceder a una vista detallada de las características de un producto en concreto.</li>
 	<p>Este requisito ha sido logrado</p>
-<li>-Requisito 22: Como administrador de PetClinic, quiero un sistema que me permita crear productos.</li>
+<li>Requisito 22: Como administrador de PetClinic, quiero un sistema que me permita crear productos.</li>
 	<p>Este requisito ha sido logrado</p>
-<li>-Requisito 23: Como administrador de PetClinic, quiero un sistema que me permita eliminar productos.</li>
+<li>Requisito 23: Como administrador de PetClinic, quiero un sistema que me permita eliminar productos.</li>
 	<p>Este requisito ha sido logrado</p>
 <h2>6. Retrospectiva del equipo </h2>
 <p>El equipo ha trabajado bien, participando activamente en todos los aspectos con vistas a la elaboración del sistema, llevando la implementación del mismo a su totalidad.
