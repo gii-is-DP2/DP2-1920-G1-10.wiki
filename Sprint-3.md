@@ -6,11 +6,11 @@ Este Sprint corresponde con las pruebas de Integración y las pruebas E2E de la 
 El grupo aspira a una aplicación de nivel 2, con 5 entidades (la quinta será desarrollada en el último sprint) y 20 historias de usuario, de las cuales 12 engloban a dos entidades (reserva/producto y matingOffer/pet) y al menos una engloba a tres entidades (cita/matingOffer/pet).
 <h2>Justificación</h2>
 <strong><li>Nivel hasta 6 puntos. Debe incluir:</strong></li><ul>
-<br><li>Al menos un escenario positivo y un escenario negativo definidos por cada historia de usuario.</li>
+<br><li><strong>Al menos un escenario positivo y un escenario negativo definidos por cada historia de usuario.</strong></li>
 Los cuales están definidos en la wiki principal del repositorio.
-<li>Desarrollo de pruebas de integración con la base de datos.</li>
-Para el desarrollo de estas pruebas implementamos las pruebas de servicioy las pruebas de repositorio para querys customizadas (es decir, aquellas clases que contengan la anotación @DataJpaTest). <br>Además se modifican los ficheros application.properties, application-mysql.properties y el pom para integrar la base de datos mysql. Para ejecutar estos tests se utilizará una nueva "Run Configuration" que integre la base de datos.
-<li>Desarrollo de pruebas de interfaz de usuario para al menos 6 de las historias de usuario definidas para el proyecto, cubriendo todos los escenarios definidos para ellas</li>
+<li><strong>Desarrollo de pruebas de integración con la base de datos.<strong></li>
+Para el desarrollo de estas pruebas implementamos las pruebas de servicio y las pruebas de repositorio para querys customizadas (es decir, aquellas clases que contengan la anotación @DataJpaTest). <br>Además se modifican los ficheros application.properties, application-mysql.properties y el pom para integrar la base de datos mysql. Para ejecutar estos tests se utilizará una nueva "Run Configuration" que integre la base de datos.
+<li><strong>Desarrollo de pruebas de interfaz de usuario para al menos 6 de las historias de usuario definidas para el proyecto, cubriendo todos los escenarios definidos para ellas<strong></li>
 Explicado en el Nivel hasta 8 puntos.
 </ul>
 <h2>Retrospectiva del equipo </h2>
