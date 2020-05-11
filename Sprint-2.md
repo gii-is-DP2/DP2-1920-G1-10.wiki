@@ -18,7 +18,7 @@ Petinder es una aplicación enfocada al apareamiento de mascotas, en la que los 
 
 <h2> 4.	División del Trabajo e Implementación </h2>
 <p>El trabajo fue realizado por los cuatro miembros integrantes realizando la siguiente división de tareas:<br>
-<br>Luis Pardo López y José María Fernández Zambrano: <li>Realizarán las tareas para las entidades cita y matingOffer (incluyen los requisitos 1-12).</li> <li>Luis se encargará de las matingOffers y José María de las Citas.</li><br>Gonzalo Fernández de la Torre y Félix Jiménez González: <li>Realizarán las tareas para las entidades product y booking (requisitos 13-23).</li><br> <li>Félix se encargará de producto y Gonzalo de la implementación de las reservas.</li></p><br>
+<br>Luis Pardo López y José María Fernández Zambrano: <li>Realizarán las tareas para las entidades cita y matingOffer (incluyen los requisitos 1-12).</li> <li>Luis se encargará de las matingOffers y José María de las Citas.</li><br>Gonzalo Fernández de la Torre y Félix Jiménez González: <li>Realizarán las tareas para las entidades product y booking (requisitos 13-23).</li><li>Félix se encargará de producto y Gonzalo de la implementación de las reservas.</li></p><br>
 
 <h2>5. Requisitos</h2>
 
@@ -50,7 +50,7 @@ Petinder es una aplicación enfocada al apareamiento de mascotas, en la que los 
 	<p>Este requisito ha sido logrado</p>
 <li>-Requisito 23: Como administrador de PetClinic, quiero un sistema que me permita eliminar productos.</li>
 	<p>Este requisito ha sido logrado</p>
-<h2>5.	Retrospectiva del equipo </h2>
+<h2>6. Retrospectiva del equipo </h2>
 <p>El equipo ha trabajado bien, participando activamente en todos los aspectos con vistas a la elaboración del sistema, llevando la implementación del mismo a su totalidad.
 Sin embargo, todos sentimos que nos hemos visto perjudicados por la situación del confinamiento en la que, sumándole el trabajo del resto de asignaturas, no hemos podido llevar los tests con completitud. Salieron dudas de última hora por las que fallaban los tests de matingOffer o cita, ya que al ser dos entidades muy relacionadas si una fallaba, la otra iba a fallar de igual manera.
 Por el resto, existe un buen ambiente de trabajo y no ha habido problema entre las parejas ni a la hora de integrar cada uno su parte, ni a la hora de trabajar en equipo. 
