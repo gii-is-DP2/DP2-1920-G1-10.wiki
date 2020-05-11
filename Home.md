@@ -346,7 +346,7 @@
         compatibles con la que he elegido <strong>para</strong> determinar cuál quiero cruzar.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Elijo una mascota para concertar una cita y me sale la lista para elegir la mía, con mis mascotas compatibles.</<p>
+                <p>Elijo una mascota para concertar una cita y me sale la lista para elegir la mía, con mis mascotas compatibles.</p>
 <table>
   <tr>
     <th><strong>Mating Offer y Mascota</strong></th>
@@ -358,17 +358,14 @@
     <td>-</td>
     <td>{Leo, Basil, Rosy, Lucky, Jewel, pruebaMasc}</td>
   </tr>
-
 <tr>
     <td>Actions</td>
     <td>-</td>
     <td>{crear}</td>
-  </tr>
-
+</tr>
 </table>
-
-            <h3>Casos Negativos</h3>
-                <p>Elijo una mascota para concertar una cita y no me deja elegir ninguna porque son todas demasiado mayores.</<p>
+           <li><h3>Casos Negativos</h3></li>
+                <p>Elijo una mascota para concertar una cita y no me deja elegir ninguna porque son todas demasiado mayores.</p>
 <table>
   <tr>
     <th><strong>Mating Offer y Mascota</strong></th>
