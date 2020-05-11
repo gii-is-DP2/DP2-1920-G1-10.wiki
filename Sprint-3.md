@@ -1,4 +1,4 @@
-<h1 align="center">Sprint 2</h1>
+<h1 align="center">Sprint 3</h1>
 <h2>Introducción</h2>
 Este Sprint corresponde con las pruebas de Integración y las pruebas E2E de la aplicación, entre otras. Para el desarrollo de dichas pruebas se ha necesitado primeramente completar en su totalidad cuatro de las cinco entidades a implementar.<br><br>Además se ha seguido trabajando con la misma asignación de historias de usuario que se tenían implementadas en la página principal de la wiki, con la misma asignación de Entidades-Alumnos. Por ello, los grupos de trabajo siguen siendo:<br><br><li>José María Fernández Zambrano y Luis Pardo López</li>
 <li>Gonzalo Fernández de la Torre y Félix Jiménez González</li>
@@ -52,7 +52,7 @@ Además, se ha intentado integrar travis, agregando un archivo application-mysql
 <tr>
     <td>Jiménez González</td>
     <td>Félix</td>
-    <td></td>
+    <td>53.7</td>
 </tr>
 </table>
 
