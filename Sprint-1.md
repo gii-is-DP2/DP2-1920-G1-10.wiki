@@ -5,7 +5,7 @@ Petinder es una aplicación enfocada al apareamiento de mascotas, en la que los 
 <h2>2.	Implementación de entidades</h2>
 <li><strong>1)	MatingOffer</strong> </li>
 <p>Una matingOffer (u oferta de apareamiento) es la entidad encargada de mostrar el interés que tiene un usuario para que una mascota suya se aparee. En este sprint podremos ver, añadir y listar matingOffers.</p>
-<li><strong>2)	<strong>Cita</strong> </l1>
+<li><strong>2)	Cita</strong> </l1>
 <p>Dentro de una MatingOffer podemos crear citas, en las que especificamos la mascota con la que queremos enlazar a la que se encuentra en la MatingOffer, el lugar y la fecha. En este sprint consideramos la posibilidad de crear, listar y ver una cita.</p>
 <li><strong>3)	Product</strong> </li>
 <p>Una entidad Product, que permita ver el nombre, una breve descripción, el precio, el stock disponible y una foto. En este sprint podremos listar, eliminar, ver y crear productos (la creación y la eliminación se le reserva al administrador). <p>
