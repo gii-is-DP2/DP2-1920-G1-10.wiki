@@ -60,6 +60,8 @@ En este sprint se ha podido completar todas las partes que teníamos previstas, 
 
 Mientras que la mayoría de los test eran fáciles de realizar y no han dado mucha problemática, notamos que hemos tenido que pausarnos bastante con los test de Integración. Por otro lado los test de Interfaz de Usuarios, que creíamos que iban a ser los más tediosos, resultaron ser los primeros en ser completados. </br>
 
-En general la comunicación del grupo ha sido excelente y ha habido mucho apoyo a los demás compañeros. Creemos que esto ha sido fundamental para completar a tiempo este Sprint.
+En general la comunicación del grupo ha sido excelente y ha habido mucho apoyo a los demás compañeros. Creemos que esto ha sido fundamental para completar a tiempo este Sprint. </br>
+
+
 
 
