@@ -56,7 +56,8 @@ Además, se ha intentado integrar travis, agregando un archivo application-mysql
 </tr>
 </table>
 
-En este sprint se ha podido completar todas las partes que teníamos previstas, no obstante el único problema que no hemos sabido gestionar ha sido la integración continua con Travis, ya que al ejecutar los test muchos fallaban, aun ejecutándose satisfactoriamente con la configuración añadida para integrar la aplicación con MySQL.</br>
+En este sprint se ha podido completar todas las partes que teníamos previstas, no obstante el único problema que no hemos sabido gestionar ha sido la integración continua con Travis, ya que al ejecutar los test muchos fallaban, aun ejecutándose satisfactoriamente con la configuración añadida para integrar la aplicación con MySQL. </br>
+
 Mientras que la mayoría de los test eran fáciles de realizar y no han dado mucha problemática, notamos que hemos tenido que pausarnos bastante con los test de Integración. Por otro lado los test de Interfaz de Usuarios, que creíamos que iban a ser los más tediosos, resultaron ser los primeros en ser completados. </br>
 
 En general la comunicación del grupo ha sido excelente y ha habido mucho apoyo a los demás compañeros. Creemos que esto ha sido fundamental para completar a tiempo este Sprint.
