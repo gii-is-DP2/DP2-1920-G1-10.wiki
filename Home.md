@@ -640,39 +640,323 @@
 
 </table>  
             <li><h3>Casos Negativos</h3></li>
-                <p>He solicitado un producto pero no me deja adquirirlo porque he excedido las existencias.</<p>
+                <p>He solicitado un producto pero no me deja adquirirlo porque he excedido las existencias.</p>
+ <table>
+    <tr>
+      <th><strong>Booking</strong></th>
+      <th>Datos de Entrada</th>
+      <th>Salida</th>
+
+    </tr>
+  <tr>
+      <td>Producto</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+  <tr>
+      <td>Numero de productos</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+  <tr>
+      <td>Fecha</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+  <tr>
+      <td>Actions</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+
+  </table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/12">task-012</a></h2>
         <p><strong>Como</strong> usuario de petinder, <strong>quiero</strong> que se pueda ver de una forma más visual cuando un producto se ha agotado y no se pueda reservar <strong>para</strong> que no me deje reservar un producto que no se encuentra disponible.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>El stock del producto está a cero, y no se puede reservar, además que se visualiza en color rojo el stock y el botón de "Sold out".</<p>
+                <p>El stock del producto está a cero, y no se puede reservar, además que se visualiza en color rojo el stock y el botón de "Sold out".</p>
+ <table>
+    <tr>
+      <th><strong>Productos y Booking</strong></th>
+      <th>Datos de Entrada</th>
+      <th>Salida</th>
+
+    </tr>
+  <tr>
+      <td>Nombre del Producto</td>
+      <td>Champu para perros</td>
+      <td>Champu para perros</td>
+    </tr>
+<tr>
+      <td>Descripción del producto</td>
+      <td>Champú para perros esencia de aloe</td>
+      <td>Champú para perros esencia de aloe</td>
+    </tr>
+  
+  <tr>
+      <td>Precio</td>
+      <td>9.6</td>
+      <td>9.6</td>
+    </tr>
+  <tr>
+      <td>Stock</td>
+      <td>30</td>
+      <td>0</td>
+    </tr>
+  <tr>
+      <td>Actions</td>
+      <td>Book</td>
+      <td>Sold Out</td>
+    </tr>
+ <tr>
+      <td>Actions</td>
+      <td>-</td>
+      <td>Delete</td>
+   </tr>
+
+  </table>
             <li><h3>Casos Negativos</h3></li>
-                <p>El stock es mayor que cero, por lo que se puede reservar.</<p>
+                <p>El stock es mayor que cero, por lo que se puede reservar.</p>
+<table>
+    <tr>
+      <th><strong>Productos y Booking</strong></th>
+      <th>Datos de Entrada</th>
+      <th>Salida</th>
+
+    </tr>
+  <tr>
+      <td>Nombre del Producto</td>
+      <td>Champu para perros</td>
+      <td>Champu para perros</td>
+    </tr>
+<tr>
+      <td>Descripción del producto</td>
+      <td>Champú para perros esencia de aloe</td>
+      <td>Champú para perros esencia de aloe</td>
+    </tr>
+  
+  <tr>
+      <td>Precio</td>
+      <td>9.6</td>
+      <td>9.6</td>
+    </tr>
+  <tr>
+      <td>Stock</td>
+      <td>30</td>
+      <td>20</td>
+    </tr>
+  <tr>
+      <td>Actions</td>
+      <td>Book</td>
+      <td>Book</td>
+    </tr>
+ <tr>
+      <td>Actions</td>
+      <td>Delete</td>
+      <td>Delete</td>
+   </tr>
+
+  </table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/13">task-013</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> ver un listado de las reservas que he hecho <strong>para</strong> llevar un historial de las mismas.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>Accedo a mi listado de reservas y veo 3 reservas que he hecho, que son champú, una correa y spray antipulgas.</<p>
+                <p>Accedo a mi listado de reservas y veo 3 reservas que he hecho, que son champú, una correa y benevo.</p>
+<table>
+    <tr>
+      <th><strong>Booking</strong></th>
+      <th>Datos de Entrada</th>
+      <th>Salida</th>
+
+    </tr>
+  <tr>
+      <td>Producto</td>
+      <td>-</td>
+      <td>{Champú para perros, Arnés Challenger Roca, Benevo Para Gatos}</td>
+    </tr>
+  <tr>
+      <td>Numero de productos</td>
+      <td>-</td>
+      <td>{4,10,8}</td>
+    </tr>
+  <tr>
+      <td>Fecha</td>
+      <td>-</td>
+      <td>{2013-05-1,2013-05-2,2013-05-3}</td>
+    </tr>
+  <tr>
+      <td>Actions</td>
+      <td>-</td>
+      <td>{Delete, Delete, Delete}</td>
+    </tr>
+
+  </table>
             <li><h3>Casos Negativos</h3></li>
-                <p>Accedo a mi listado de reservas y no muestra nada porque no he hecho reservas.</<p>
+                <p>Accedo a mi listado de reservas y no muestra nada porque no he hecho reservas.</p>
+<table>
+    <tr>
+      <th><strong>Booking</strong></th>
+      <th>Datos de Entrada</th>
+      <th>Salida</th>
+
+    </tr>
+  <tr>
+      <td>Producto</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+  <tr>
+      <td>Numero de productos</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+  <tr>
+      <td>Fecha</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+  <tr>
+      <td>Actions</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+
+  </table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/14">task-014</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> poder eliminar una reserva <strong>para</strong> poder ver con claridad las actuales.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Elimino la reserva del champú.</<p>
+<table>
+    <tr>
+      <th><strong>Booking</strong></th>
+      <th>Datos de Entrada</th>
+      <th>Salida</th>
+
+    </tr>
+  <tr>
+      <td>Producto</td>
+      <td>Champú para perros</td>
+      <td>-</td>
+    </tr>
+  <tr>
+      <td>Numero de productos</td>
+      <td>4</td>
+      <td>-</td>
+    </tr>
+  <tr>
+      <td>Fecha</td>
+      <td>2020-05-1</td>
+      <td>-</td>
+    </tr>
+  <tr>
+      <td>Actions</td>
+      <td>Delete</td>
+      <td>-</td>
+    </tr>
+
+  </table>
             <li><h3>Casos Negativos</h3></li>
                 <p>No me deja eliminar una reserva porque no estoy logueado.</<p>
+<table>
+    <tr>
+      <th><strong>Booking</strong></th>
+      <th>Datos de Entrada</th>
+      <th>Salida</th>
+
+    </tr>
+  <tr>
+      <td>Producto</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+  <tr>
+      <td>Numero de productos</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+  <tr>
+      <td>Fecha</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+  <tr>
+      <td>Actions</td>
+      <td>-</td>
+      <td>-</td>
+    </tr>
+
+  </table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/15">task-015</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> actualizar mis reservas.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Actualizo sin problema la reserva</<p>
+<table>
+    <tr>
+      <th><strong>Booking</strong></th>
+      <th>Datos de Entrada</th>
+      <th>Salida</th>
+
+    </tr>
+  <tr>
+      <td>Producto</td>
+      <td>Champú para perros</td>
+      <td>Champú para perros</td>
+    </tr>
+  <tr>
+      <td>Numero de productos</td>
+      <td>4</td>
+      <td>8</td>
+    </tr>
+  <tr>
+      <td>Fecha</td>
+      <td>2020-05-1</td>
+      <td>2020-05-3</td>
+    </tr>
+  <tr>
+      <td>Actions</td>
+      <td>Delete</td>
+      <td>Delete</td>
+    </tr>
+
+  </table>
+
             <li><h3>Casos Negativos</h3></li>
-                <p>No se realiza la actualización porque se incrementa el número de productos reservados y no hay existencias.</<p>
+                <p>No se realiza la actualización porque se incrementa el número de productos reservados y no hay existencias.</p>
+<table>
+    <tr>
+      <th><strong>Booking</strong></th>
+      <th>Datos de Entrada</th>
+      <th>Salida</th>
+
+    </tr>
+  <tr>
+      <td>Producto</td>
+      <td>Champú para perros</td>
+      <td>Champú para perros</td>
+    </tr>
+  <tr>
+      <td>Numero de productos</td>
+      <td>4</td>
+      <td>4</td>
+    </tr>
+  <tr>
+      <td>Fecha</td>
+      <td>2020-05-1</td>
+      <td>2020-05-1</td>
+    </tr>
+  <tr>
+      <td>Actions</td>
+      <td>Delete</td>
+      <td>Delete</td>
+    </tr>
+
+  </table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/16">task-016</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> poder acceder a una vista detallada de las características de un producto en concreto <strong>para</strong> tener una idea visual del producto que voy a reservar.</p>
