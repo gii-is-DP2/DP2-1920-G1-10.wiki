@@ -292,8 +292,53 @@
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Elijo la opción de concertar una cita y me deja elegir una lista de mis mascotas para elegir la que quiero cruzar.</<p>
+<table>
+  <tr>
+    <th><strong>Cita</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre de la mascota</td>
+    <td>pruebaFem</td>
+    <td>pruebaFem</td>
+  </tr>
+<tr>
+    <td>Descripción de la oferta</td>
+    <td>New cita Success</td>
+    <td>New cita Success</td>
+  </tr>
+<tr>
+    <td>sSegunda mascota</td>
+    <td>New cita Success</td>
+    <td>New cita Success</td>
+  </tr>
+</table>
             <li><h3>Casos Negativos</h3></li>
                 <p>Elijo la opción de concertar cita y no me deja porque intento concertar una cita con una mascota propia.</<p>
+<table>
+  <tr>
+    <th><strong>Cita</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre de la mascota</td>
+    <td>pruebaFem</td>
+    <td>pruebaFem</td>
+  </tr>
+<tr>
+    <td>sSegunda mascota</td>
+    <td>pruebaFem</td>
+    <td>-</td>
+  </tr>
+<
+<tr>
+    <td>Descripción de la oferta</td>
+    <td>New cita Success</td>
+    <td>-</td>
+  </tr>
+/table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/6">task-006</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> que salga una lista de mis mascotas 
