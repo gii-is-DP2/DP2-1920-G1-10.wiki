@@ -304,15 +304,16 @@
     <td>pruebaFem</td>
   </tr>
 <tr>
-    <td>Descripción de la oferta</td>
-    <td>New cita Success</td>
-    <td>New cita Success</td>
-  </tr>
-<tr>
     <td>sSegunda mascota</td>
     <td>leo</td>
     <td>leo</td>
   </tr>
+<tr>
+    <td>Descripción de la oferta</td>
+    <td>New cita Success</td>
+    <td>New cita Success</td>
+  </tr>
+
 </table>
             <li><h3>Casos Negativos</h3></li>
                 <p>Elijo la opción de concertar cita y no me deja porque intento concertar una cita con una mascota propia.</<p>
@@ -332,13 +333,13 @@
     <td>pruebaFem</td>
     <td>-</td>
   </tr>
-<
+
 <tr>
     <td>Descripción de la oferta</td>
     <td>New cita Success</td>
     <td>-</td>
   </tr>
-/table>
+</table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/6">task-006</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> que salga una lista de mis mascotas 
@@ -346,6 +347,7 @@
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Elijo una mascota para concertar una cita y me sale la lista para elegir la mía, con mis mascotas compatibles.</<p>
+
             <li><h3>Casos Negativos</h3></li>
                 <p>Elijo una mascota para concertar una cita y no me deja elegir ninguna porque son todas demasiado mayores.</<p>
         </ul>
@@ -355,8 +357,64 @@
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Pulso el botón de aceptar y la cita queda establecida.</<p>
+<table>
+  <tr>
+    <th><strong>Cita</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre de la mascota</td>
+    <td>pruebaFem</td>
+    <td>pruebafem</td>
+  </tr>
+<tr>
+    <td>sSegunda mascota</td>
+    <td>leo</td>
+    <td>leo</td>
+  </tr>
+
+<tr>
+    <td>Boton</td>
+    <td>Aceptar</td>
+    <td>aceptar</td>
+  </tr>
+<tr>
+    <td>Status</td>
+    <td>Acepted</td>
+    <td>Acepted</td>
+  </tr>
+</table>
             <li><h3>Casos Negativos</h3></li>
                 <p>Pulso el botón de aceptar y me sale error, porque he elegido una fecha en el pasado.</<p>
+<table>
+  <tr>
+    <th><strong>Cita</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre de la mascota</td>
+    <td>pruebaFem</td>
+    <td>pruebafem</td>
+  </tr>
+<tr>
+    <td>sSegunda mascota</td>
+    <td>leo</td>
+    <td>leo</td>
+  </tr>
+
+<tr>
+    <td>Boton</td>
+    <td>Aceptar</td>
+    <td>-</td>
+  </tr>
+<tr>
+    <td>Status</td>
+    <td>pending</td>
+    <td>Error, fecha no valida</td>
+  </tr>
+</table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/8">task-008</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> un botón de rechazar en una cita 
@@ -364,8 +422,60 @@
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Rechazo la cita y el sistema me la deja de mostrar.</<p>
+<table>
+  <tr>
+    <th><strong>Cita</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre de la mascota</td>
+    <td>pruebaFem</td>
+    <td>pruebafem</td>
+  </tr>
+<tr>
+    <td>sSegunda mascota</td>
+    <td>leo</td>
+    <td>leo</td>
+  </tr>
+
+
+<tr>
+    <td>Status</td>
+    <td>Acepted</td>
+    <td>Acepted</td>
+  </tr>
+</table>
             <li><h3>Casos Negativos</h3></li>
                 <p>Rechazo la cita y el sistema la sigue mostrando como pendiente.</<p>
+<table>
+  <tr>
+    <th><strong>Cita</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre de la mascota</td>
+    <td>pruebaFem</td>
+    <td>pruebafem</td>
+  </tr>
+<tr>
+    <td>sSegunda mascota</td>
+    <td>leo</td>
+    <td>leo</td>
+  </tr>
+
+<tr>
+    <td>Boton</td>
+    <td>rechazar</td>
+    <td>rechazar</td>
+  </tr>
+<tr>
+    <td>Status</td>
+    <td>Pending</td>
+    <td>pending</td>
+  </tr>
+</table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/9">task-009</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> que se vea reflejado el estado de una cita 
