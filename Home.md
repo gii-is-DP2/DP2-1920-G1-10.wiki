@@ -367,7 +367,7 @@
 
 </table>
 
-            <li><h3>Casos Negativos</h3></li>
+            <h3>Casos Negativos</h3>
                 <p>Elijo una mascota para concertar una cita y no me deja elegir ninguna porque son todas demasiado mayores.</<p>
 <table>
   <tr>
