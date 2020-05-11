@@ -347,9 +347,47 @@
         <ul>
             <li><h3>Casos Positivos</h3></li>
                 <p>Elijo una mascota para concertar una cita y me sale la lista para elegir la mía, con mis mascotas compatibles.</<p>
+<table>
+  <tr>
+    <th><strong>Mating Offer y Mascota</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre de la mascota</td>
+    <td>-</td>
+    <td>{Leo, Basil, Rosy, Lucky, Jewel, pruebaMasc}</td>
+  </tr>
+
+<tr>
+    <td>Actions</td>
+    <td>-</td>
+    <td>{crear}</td>
+  </tr>
+
+</table>
 
             <li><h3>Casos Negativos</h3></li>
                 <p>Elijo una mascota para concertar una cita y no me deja elegir ninguna porque son todas demasiado mayores.</<p>
+<table>
+  <tr>
+    <th><strong>Mating Offer y Mascota</strong></th>
+    <th>Datos de Entrada</th>
+    <th>Salida</th>
+  </tr>
+<tr>
+    <td>Nombre de la mascota</td>
+    <td>-</td>
+    <td>{}</td>
+  </tr>
+
+<tr>
+    <td>Actions</td>
+    <td>-</td>
+    <td>{crear}</td>
+  </tr>
+
+</table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/7">task-007</a></h2>
         <p><strong>Como</strong> usuario de PeTinder, <strong>quiero</strong> un botón de aceptar en una cita 
