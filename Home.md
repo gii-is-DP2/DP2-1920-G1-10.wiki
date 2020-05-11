@@ -888,7 +888,6 @@
       <th><strong>Booking</strong></th>
       <th>Datos de Entrada</th>
       <th>Salida</th>
-
     </tr>
   <tr>
       <td>Producto</td>
