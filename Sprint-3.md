@@ -60,6 +60,15 @@ En este sprint se ha podido completar todas las partes que teníamos previstas, 
 
 Mientras que la mayoría de los test eran fáciles de realizar y no han dado mucha problemática, notamos que hemos tenido que pausarnos bastante con los test de Integración. Por otro lado los test de Interfaz de Usuarios, que creíamos que iban a ser los más tediosos, resultaron ser los primeros en ser completados. </br>
 
+El trabajo que se ha llevado a cabo y el demandado por la asignatura es el siguiente:
+<li><strong>85% de las historias de usuario implementadas</strong></li>
+Se han llevado a cabo el 90% (18/20).
+<li><strong>Pruebas unitarias implementadas para todas esas historias de usuario</strong></li>
+Realizadas
+<li><strong>Pruebas de integración implementadas</strong></li>
+Realizadas
+<li><strong>85% de las pruebas de interfaz de usuario implementadas</strong></li>
+Se ha realizado el 88'88% (8/9)</br>
 En general la comunicación del grupo ha sido excelente y ha habido mucho apoyo a los demás compañeros. Creemos que esto ha sido fundamental para completar a tiempo este Sprint. </br>
 
 
