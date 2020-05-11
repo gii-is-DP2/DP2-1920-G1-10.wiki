@@ -839,7 +839,7 @@
     <td>Delete</td>
   </tr>
 </table>
- <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/19">task-018</a></h2>
+ <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/19">task-019</a></h2>
         <p><strong>Como</strong> usuario de PetClinic, <strong>quiero</strong> una funcionalidad que me permita crear comentarios <strong>para</strong> poder contactar con el administrador de la tienda para obtener información.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
@@ -847,7 +847,7 @@
             <li><h3>Casos Negativos</h3></li>
                 <p>No se crea satisfactoriamente debido a que sobrepasa el límite</<p>
         </ul>
- <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/20">task-018</a></h2>
+ <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/20">task-020</a></h2>
         <p><strong>Como</strong> administrador de PetClinic, <strong>quiero</strong> una funcionalidad que me permita eliminar comentarios <strong>para</strong> poder eliminar aquellas peticiones ya atendidas.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
