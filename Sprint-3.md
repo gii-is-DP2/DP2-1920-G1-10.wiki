@@ -13,7 +13,20 @@ Para el desarrollo de estas pruebas implementamos las pruebas de servicio y las 
 <li><strong>Desarrollo de pruebas de interfaz de usuario para al menos 6 de las historias de usuario definidas para el proyecto, cubriendo todos los escenarios definidos para ellas<strong></li>
 Explicado en el Nivel hasta 8 puntos.
 </ul>
-<h2>Retrospectiva del equipo </h2>
+<strong><li>Nivel hasta 8 puntos. Debe incluir:</strong></li><ul>
+<br><li><strong>Todos los requisitos del nivel hasta 6 puntos</strong></li>
+Se encuentran definidos arriba.
+<li><strong>Desarrollo de pruebas de interfaz de usuario para al menos 9 de las historias de usuario definidas para el proyecto, cubriendo todos los escenarios definidos para ellas.<strong></li>
+Se han realizado las pruebas para 8 historias de usuario, que es el <strong>88.9%</strong> del total.
+<li><strong>Desarrollo de pruebas end-to-end en los controladores de la aplicación.<strong></li>
+Se han realizado las pruebas e2e de las cuatro entidades que se están implementando en el momento. Para ello, hemos utilizados las anotaciones necesarias para instanciar el contexto de la aplicación sin lanzar Tomcat, así como usando los roles que serían necesarios para que funcionen los métodos. Estas anotaciones son:
+<li>@ExtendWith(SpringExtension.class)</li>
+<li>@SpringBootTest(webEnvironment=SpringBootTest.WebEnvironment.MOCK)</li>
+<li>@AutoConfigureMockMvc</li>
+<li>@Transactional</li>
+<li>@WithMockUser(username="admin1",authorities= {"admin"})</li>
+</ul>
+<h2>Retrospectiva del equipo</h2>
 <table>
   <tr>
     <th>Apellidos</th>
