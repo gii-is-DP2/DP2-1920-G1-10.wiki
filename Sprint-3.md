@@ -20,12 +20,13 @@ Se encuentran definidos arriba.
 Se han realizado las pruebas para 8 historias de usuario, que es el <strong>88.9%</strong> del total.
 <li><strong>Desarrollo de pruebas end-to-end en los controladores de la aplicación.<strong></li>
 Se han realizado las pruebas e2e de las cuatro entidades que se están implementando en el momento. Para ello, hemos utilizados las anotaciones necesarias para instanciar el contexto de la aplicación sin lanzar Tomcat, así como usando los roles que serían necesarios para que funcionen los métodos. Estas anotaciones son:
-<br>@ExtendWith(SpringExtension.class)
+<br><br>@ExtendWith(SpringExtension.class)
 <br>@SpringBootTest(webEnvironment=SpringBootTest.WebEnvironment.MOCK)
 <br>@AutoConfigureMockMvc
 <br>@Transactional
 <br>@WithMockUser(username="admin1",authorities= {"admin"})
 </ul>
+Además, se ha intentado integrar travis, agregando un archivo application-mysql-travis.properties y modificando el travis.yml.
 <h2>Retrospectiva del equipo</h2>
 <table>
   <tr>
