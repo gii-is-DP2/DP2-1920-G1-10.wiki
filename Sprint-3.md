@@ -9,7 +9,7 @@ El grupo aspira a una aplicación de nivel 2, con 5 entidades (la quinta será d
 <br><li>Al menos un escenario positivo y un escenario negativo definidos por cada historia de usuario.</li>
 Los cuales están definidos en la wiki principal del repositorio.
 <li>Desarrollo de pruebas de integración con la base de datos.</li>
-Para el desarrollo de estas pruebas implementamos las pruebas de servicioy las pruebas de repositorio para querys customizadas (es decir, aquellas clases que contengan la anotación @DataJpaTest). <br>Además se modifican los ficheros application.properties, application-mysql.properties y el pom para integrar la base de datos mysql. Para ejecutar estos tests se utilizará una nueva "_Run Configuration_" que integre la base de datos.
+Para el desarrollo de estas pruebas implementamos las pruebas de servicioy las pruebas de repositorio para querys customizadas (es decir, aquellas clases que contengan la anotación @DataJpaTest). <br>Además se modifican los ficheros application.properties, application-mysql.properties y el pom para integrar la base de datos mysql. Para ejecutar estos tests se utilizará una nueva "Ru**s**n Configuration" que integre la base de datos.
 <li>Desarrollo de pruebas de interfaz de usuario para al menos 6 de las historias de usuario definidas para el proyecto, cubriendo todos los escenarios definidos para ellas</li>
 Explicado en el Nivel hasta 8 puntos.
 </ul>
