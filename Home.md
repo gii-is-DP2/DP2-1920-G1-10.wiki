@@ -672,13 +672,13 @@
   </table>
         </ul>
     <h2><a href = "https://github.com/gii-is-DP2/DP2-1920-G1-10/issues/12">task-012</a></h2>
-        <p><strong>Como</strong> usuario de petinder, <strong>quiero</strong> que se pueda ver de una forma más visual cuando un producto se ha agotado y no se pueda reservar <strong>para</strong> que no me deje reservar un producto que no se encuentra disponible.</p>
+        <p><strong>Como</strong> usuario de petinder, <strong>quiero</strong> poder editar una cita <strong>para</strong> realizar modificaciones en caso de que sea necesario.</p>
         <ul>
             <li><h3>Casos Positivos</h3></li>
-                <p>El stock del producto está a cero, y no se puede reservar, además que se visualiza en color rojo el stock y el botón de "Sold out".</p>
+                <p></p>
  <table>
     <tr>
-      <th><strong>Productos y Booking</strong></th>
+      <th><strong>Cita</strong></th>
       <th>Datos de Entrada</th>
       <th>Salida</th>
     </tr>
